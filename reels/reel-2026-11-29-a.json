@@ -1,0 +1,158 @@
+{
+ "title": "الضيف من المغرب: 48 ساعة باش تصرح",
+ "brand": "مغاربة إيطاليا",
+ "voice": "Sadaltager",
+ "src_default": "Art. 7 TUI (Brocardi) · InfoImmigrazione · Arletti Partners",
+ "scenes": [
+  {
+   "hook": "48 ساعة باش تصرح",
+   "text": "عندك الواليدين ولا شي ضيف جاي من المغرب للعطلة؟ عندك غير ثمانية وأربعين ساعة باش تصرح بيه للبوليس.",
+   "v": {
+    "type": "people",
+    "people": [
+     "man",
+     "elder"
+    ],
+    "say": [
+     {
+      "who": 1,
+      "text": "وصلت عندك!",
+      "at": 0.3
+     },
+     {
+      "who": 0,
+      "text": "صرحتي بيا؟",
+      "at": 3.0,
+      "bg": "red"
+     }
+    ]
+   },
+   "big": "",
+   "sub": ""
+  },
+  {
+   "hook": "الورقة",
+   "text": "الورقة سميتها ديكيارادزيوني دي أوسبيتاليتا. كتكتب فيها المعلومات ديالك وديال الضيف، والرقم ديال الباسبور.",
+   "v": {
+    "type": "doc",
+    "title": "DICHIARAZIONE DI OSPITALITÀ",
+    "rows": [
+     "OSPITANTE",
+     "OSPITE · PASSAPORTO",
+     "INDIRIZZO · TITOLO"
+    ],
+    "focus": 1,
+    "tag": "02 · PASSAPORTO",
+    "done": [
+     0
+    ],
+    "warn": [],
+    "at": 0.2
+   },
+   "big": "",
+   "sub": "OSPITE · PASSAPORTO"
+  },
+  {
+   "hook": "العنوان",
+   "text": "وكتكتب العنوان، وكتزيد نسخة من الكونطرا ديال الكرا ولا ديال الشرية.",
+   "v": {
+    "type": "doc",
+    "title": "DICHIARAZIONE DI OSPITALITÀ",
+    "rows": [
+     "OSPITANTE",
+     "OSPITE · PASSAPORTO",
+     "INDIRIZZO · TITOLO"
+    ],
+    "focus": 2,
+    "tag": "01 · INDIRIZZO",
+    "done": [
+     0,
+     1
+    ],
+    "warn": [],
+    "at": 0.2
+   },
+   "big": "",
+   "sub": "INDIRIZZO · TITOLO"
+  },
+  {
+   "hook": "مثال",
+   "text": "مثلا الواليدة وصلات نهار عشرين دجنبر؟ عندك حتى تنين وعشرين دجنبر.",
+   "v": {
+    "type": "calendar",
+    "day": 22,
+    "month": 12,
+    "sub": "آخر أجل"
+   },
+   "big": "",
+   "sub": "20/12 · 22/12"
+  },
+  {
+   "hook": "فين تديها؟",
+   "text": "كتديها للكويستورا، ولا للكوميساريا، ولا للكوموني إلى ما كاينش. وتقدر تصيفطها بالبيك ولا بالراكوماندي.",
+   "v": {
+    "type": "icons",
+    "items": [
+     [
+      "building-bank",
+      "الكويستورا"
+     ],
+     [
+      "id",
+      "الكوميساريا"
+     ],
+     [
+      "map-pin",
+      "الكوموني"
+     ],
+     [
+      "mail",
+      "البيك ولا الراكوماندي",
+      "green"
+     ]
+    ],
+    "gap": 1.3
+   },
+   "big": "",
+   "sub": ""
+  },
+  {
+   "hook": "حتى العائلة",
+   "text": "حتى إلى كان من العائلة، خاصك تصرح. إلى ما صرحتيش، الخطية من خمس مية حتى تلت آلاف وخمس مية أورو.",
+   "v": {
+    "type": "vs",
+    "right": {
+     "title": "صرحتي",
+     "value": "0 €",
+     "icon": "check",
+     "color": "green"
+    },
+    "left": {
+     "title": "ما صرحتيش",
+     "value": "500 - 3.500 €",
+     "icon": "alert-triangle",
+     "color": "red"
+    },
+    "gap": 2.5
+   },
+   "big": "",
+   "sub": ""
+  },
+  {
+   "hook": "",
+   "big": "تابعنا",
+   "sub": "صيفطو لشي واحد خاصو يعرف",
+   "text": "جاي عندك شي ضيف هاد العطلة؟ سيفي هاد الفيديو، وصيفطو لشي واحد خاصو يعرف، وتابع مغاربة إيطاليا.",
+   "v": {
+    "type": "map",
+    "view": "med",
+    "route": [
+     "Casablanca",
+     "Milano"
+    ],
+    "pins": [],
+    "dur": 2.2
+   }
+  }
+ ]
+}
