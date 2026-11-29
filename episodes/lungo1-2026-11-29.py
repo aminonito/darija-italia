@@ -4,7 +4,7 @@ JOB = json.load(open(os.path.join(ROOT, "tts/jobs/lungo1-2026-11-29.json"), enco
 AUDIO_DIR = os.path.join(ROOT, "tts/audio/lungo1-2026-11-29-final")
 BRAND = "مغاربة إيطاليا"
 T = {k: v.replace("گ", "ك") for k, v in JOB["blocks"].items()}
-EP_EDITS = os.path.join(ROOT, "tts/jobs/lungo1-2026-11-29-edits.json")
+EP_EDITS = os.path.join(ROOT, "tts/edits/lungo1-2026-11-29-edits.json")
 EDITS = json.load(open(EP_EDITS, encoding="utf-8")) if os.path.exists(EP_EDITS) else {}
 for k, pairs in EDITS.items():
     for a, b in pairs:
