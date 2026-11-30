@@ -220,7 +220,7 @@ def _base(view, box):
     if MAPSTYLE == "neon":
         # stile neon 3D (30/11/2026): spessore, bordo luminoso, regioni a linee sottili
         isit = view in ("italy", "north", "south")
-        mains = [n for n in polys if view != "med" or n in ("ITA", "MAR")]
+        mains = [n for n in polys if isit or n in ("ITA", "MAR")]
         dep = 9 * SS
         for k in range(dep, 0, -SS):  # spessore (lati del blocco)
             for name in mains:
