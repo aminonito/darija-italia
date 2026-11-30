@@ -14,16 +14,16 @@ from PIL import Image, ImageDraw, ImageFilter
 import numpy as np
 
 THEMES = {
-    "casablanca": dict(top=(12, 14, 20), bot=(22, 22, 36), glow1=(206, 43, 55), glow2=(0, 98, 51),
+    "casablanca": dict(neon=(80, 210, 200), top=(12, 14, 20), bot=(22, 22, 36), glow1=(206, 43, 55), glow2=(0, 98, 51),
                        accent=(206, 43, 55), accent_text=(245, 245, 242), gold=(236, 196, 96), bar=(0, 166, 81),
                        bar2=(0, 98, 51), pattern="arches", cap="box", pill_r=1.0, sub=(200, 200, 205)),
-    "chefchaouen": dict(top=(8, 18, 40), bot=(16, 38, 78), glow1=(40, 120, 220), glow2=(0, 170, 200),
+    "chefchaouen": dict(neon=(64, 196, 255), top=(8, 18, 40), bot=(16, 38, 78), glow1=(40, 120, 220), glow2=(0, 170, 200),
                         accent=(36, 120, 226), accent_text=(250, 250, 255), gold=(255, 206, 96), bar=(80, 190, 255),
                         bar2=(28, 92, 170), pattern="diamonds", cap="pill", pill_r=0.3, sub=(190, 210, 235)),
-    "sahara": dict(top=(30, 16, 10), bot=(58, 30, 16), glow1=(222, 110, 36), glow2=(150, 60, 28),
+    "sahara": dict(neon=(255, 176, 90), top=(30, 16, 10), bot=(58, 30, 16), glow1=(222, 110, 36), glow2=(150, 60, 28),
                    accent=(214, 98, 30), accent_text=(255, 248, 240), gold=(252, 214, 120), bar=(244, 160, 60),
                    bar2=(150, 70, 24), pattern="waves", cap="underline", pill_r=0.55, sub=(232, 206, 180)),
-    "zitoun": dict(top=(8, 24, 18), bot=(14, 44, 32), glow1=(0, 150, 80), glow2=(190, 160, 50),
+    "zitoun": dict(neon=(150, 230, 130), top=(8, 24, 18), bot=(14, 44, 32), glow1=(0, 150, 80), glow2=(190, 160, 50),
                    accent=(0, 140, 72), accent_text=(245, 250, 245), gold=(240, 212, 110), bar=(120, 220, 150),
                    bar2=(0, 98, 51), pattern="dots", cap="box", pill_r=0.15, sub=(196, 220, 204)),
 }

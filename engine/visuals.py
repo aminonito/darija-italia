@@ -29,10 +29,12 @@ LANG = "ar"      # "ar" = darija (destra→sinistra), "it" = italiano (sinistra�
 FONTMAP = {}     # nome logico ("Tajawal-Black", "Tajawal-ExtraBold", "Tajawal-Bold") → percorso .ttf
 
 
-def configure(lang=None, fonts=None, accent=None):
+def configure(lang=None, fonts=None, accent=None, neon=None, mapstyle=None):
     """es. configure(lang="it", fonts={"Tajawal-Black": PB, "Tajawal-ExtraBold": PB, "Tajawal-Bold": PS}, accent=(126,214,160))"""
-    global LANG, GOLD
+    global LANG, GOLD, NEON, MAPSTYLE
     if lang: LANG = lang
+    if neon: NEON = tuple(neon)
+    if mapstyle: MAPSTYLE = mapstyle
     if fonts: FONTMAP.update(fonts); _fc.clear()
     if accent: GOLD = tuple(accent)
 
@@ -188,8 +190,12 @@ def check_morocco(view="med"):
     return True
 
 
+MAPSTYLE = "neon"   # "neon" (3D luminoso, default dal 30/11/2026) o "flat" (vecchio)
+NEON = (64, 196, 255)
+
+
 def _base(view, box):
-    key = (view, box)
+    key = (view, box, MAPSTYLE, NEON)
     if key in _mc: return _mc[key]
     if view in MOROCCO_VIEWS: check_morocco(view)  # blocca il render se il Marocco è tagliato o diviso
     P = _proj(view, box); x1, y1, x2, y2 = box; SS = 2
@@ -211,10 +217,43 @@ def _base(view, box):
     for name, ps in polys.items():
         for p in ps: ds.polygon([(x * SS + 10, y * SS + 14) for x, y in p], fill=(0, 0, 0, 120))
     im.alpha_composite(sh.filter(ImageFilter.GaussianBlur(10)))
-    for name, ps in polys.items():
-        main = view != "med" or name in ("ITA", "MAR")
-        fill = (58, 64, 80, 255) if main else (40, 43, 52, 255)
-        for p in ps: d.polygon([(x * SS, y * SS) for x, y in p], fill=fill, outline=(98, 104, 120, 255) if main else (62, 66, 76, 255), width=SS * 2)
+    if MAPSTYLE == "neon":
+        # stile neon 3D (30/11/2026): spessore, bordo luminoso, regioni a linee sottili
+        isit = view in ("italy", "north", "south")
+        mains = [n for n in polys if view != "med" or n in ("ITA", "MAR")]
+        dep = 9 * SS
+        for k in range(dep, 0, -SS):  # spessore (lati del blocco)
+            for name in mains:
+                for p in polys[name]: d.polygon([(x * SS, y * SS + k) for x, y in p], fill=(10, 22, 44, 255))
+        for name, ps in polys.items():
+            if name in mains: continue
+            for p in ps: d.polygon([(x * SS, y * SS) for x, y in p], fill=(22, 28, 40, 255), outline=(48, 58, 76, 255), width=SS * 2)
+        gl = Image.new("RGBA", im.size, (0, 0, 0, 0)); dg = ImageDraw.Draw(gl)
+        outer = mains
+        if isit:  # contorno esterno dell'Italia = unione delle regioni
+            from shapely.geometry import Polygon as SP
+            from shapely.ops import unary_union
+            u = unary_union([SP(p).buffer(0) for n in mains for p in polys[n]]).buffer(0.5).buffer(-0.5)
+            outer_pts = [list(g.exterior.coords) for g in ([u] if u.geom_type == "Polygon" else u.geoms)]
+        else:
+            outer_pts = [p for n in mains for p in polys[n]]
+        for name in mains:
+            for p in polys[name]: d.polygon([(x * SS, y * SS) for x, y in p], fill=(20, 40, 78, 255))
+        for name in mains:  # confini interni sottili
+            for p in polys[name]: d.line([(x * SS, y * SS) for x, y in p] + [(p[0][0] * SS, p[0][1] * SS)], fill=NEON + (90,), width=SS)
+        for p in outer_pts:
+            pts = [(x * SS, y * SS) for x, y in p]
+            dg.line(pts + [pts[0]], fill=NEON + (255,), width=SS * 9)
+            d.line(pts + [pts[0]], fill=(225, 245, 255, 255), width=SS * 2)
+        im = Image.alpha_composite(im, gl.filter(ImageFilter.GaussianBlur(SS * 7)))
+        for p in outer_pts:
+            pts = [(x * SS, y * SS) for x, y in p]
+            ImageDraw.Draw(im).line(pts + [pts[0]], fill=NEON + (255,), width=SS * 3)
+    else:
+        for name, ps in polys.items():
+            main = view != "med" or name in ("ITA", "MAR")
+            fill = (58, 64, 80, 255) if main else (40, 43, 52, 255)
+            for p in ps: d.polygon([(x * SS, y * SS) for x, y in p], fill=fill, outline=(98, 104, 120, 255) if main else (62, 66, 76, 255), width=SS * 2)
     im = im.resize((x2 - x1, y2 - y1), Image.LANCZOS)
     _mc[key] = (im, polys, P)
     return _mc[key]
@@ -622,7 +661,122 @@ def draw_doc(lay, box, spec, lt, a=1.0):
         if e2 > 0.6: L.text((cx, cy + 52), tag, font=f, fill=WHITE + (al,), anchor="mm")
 
 
-DRAW = {"doc": draw_doc, "map": draw_map, "people": draw_people, "icons": draw_icons, "bars": draw_bars, "calendar": draw_calendar,
+def mix(c, d, t): return tuple(int(c[i] + (d[i] - c[i]) * t) for i in range(3))
+
+
+# ---------------- piedistallo 3D (usato da hub e cards) ----------------
+def pedestal(L, cx, cy, w, c, al, h=None):
+    """disco isometrico con spessore e alone, centrato in (cx, cy) = centro della faccia superiore."""
+    h = h or w * 0.16; ry = w * 0.27
+    L.ellipse((cx - w * 0.62, cy - ry * 1.1 + h, cx + w * 0.62, cy + ry * 1.1 + h * 1.6), fill=mix((10, 20, 40), c, 0.35) + (int(al * 0.55),))
+    dk = tuple(int(v * 0.55) for v in c)
+    L.rectangle((cx - w / 2, cy, cx + w / 2, cy + h), fill=dk + (al,))
+    L.ellipse((cx - w / 2, cy - ry + h, cx + w / 2, cy + ry + h), fill=dk + (al,))
+    L.ellipse((cx - w / 2, cy - ry, cx + w / 2, cy + ry), fill=c + (al,))
+    lt_ = tuple(min(255, int(v * 1.25 + 30)) for v in c)
+    L.ellipse((cx - w * 0.36, cy - ry * 0.62, cx + w * 0.36, cy + ry * 0.5), outline=lt_ + (int(al * 0.6),), width=3)
+
+
+def tile_icon(lay, name, cx, cy, s, c, a):
+    """icona su piastrella lucida (effetto 3D)."""
+    L = ImageDraw.Draw(lay); al = int(255 * a)
+    L.rounded_rectangle((cx - s / 2 + 8, cy - s / 2 + 12, cx + s / 2 + 8, cy + s / 2 + 12), s * 0.22, fill=(0, 0, 0, int(al * 0.45)))
+    dk = tuple(int(v * 0.6) for v in c)
+    L.rounded_rectangle((cx - s / 2, cy - s / 2 + s * 0.06, cx + s / 2, cy + s / 2 + s * 0.06), s * 0.22, fill=dk + (al,))
+    L.rounded_rectangle((cx - s / 2, cy - s / 2, cx + s / 2, cy + s / 2), s * 0.22, fill=c + (al,))
+    L.rounded_rectangle((cx - s * 0.42, cy - s * 0.44, cx + s * 0.42, cy - s * 0.12), s * 0.16, fill=mix(c, WHITE, 0.16) + (al,))
+    paste(lay, icon(name, int(s * 0.58), WHITE, 2.4), cx, cy, a)
+
+
+# ---------------- hub: centro + icone 3D su piedistalli collegate da linee di luce ----------------
+def draw_hub(lay, box, spec, lt, a=1.0):
+    """spec: center = [icona, etichetta] (o assente), items = [[icona, etichetta, colore?], ...] (3-6),
+    gap (s tra un'icona e l'altra), t (inizio). Le icone compaiono una alla volta intorno al centro."""
+    x1, y1, x2, y2 = box; W0, H0 = x2 - x1, y2 - y1; L = ImageDraw.Draw(lay); al = int(255 * a)
+    cx, cy = (x1 + x2) / 2, (y1 + y2) / 2; its = spec["items"]; n = len(its)
+    R = min(W0, H0) * 0.36; wide = W0 > H0 * 1.3; rx, ry = min(W0 * (0.36 if wide else 0.38), R * (2.1 if wide else 1.35)), R
+    s = min(W0, H0) * (0.17 if n > 4 else 0.2) * (1.12 if wide else 1)
+    pos = []
+    for j in range(n):
+        ang = -math.pi / 2 + 2 * math.pi * j / n + (math.pi / n if n % 2 == 0 else 0)
+        pos.append((cx + rx * math.cos(ang), cy + ry * math.sin(ang)))
+    t0 = spec.get("t", 0.1); gap = spec.get("gap", 0.45)
+    # linee di luce dal centro
+    for j, (px, py) in enumerate(pos):
+        tj = t0 + 0.3 + gap * j
+        if lt < tj: continue
+        e = ease((lt - tj) / 0.35); ex, ey = cx + (px - cx) * e, cy + (py - cy) * e
+        L.line((cx, cy, ex, ey), fill=NEON + (int(al * 0.35),), width=10)
+        L.line((cx, cy, ex, ey), fill=(220, 245, 255, int(al * 0.9)), width=3)
+        if e >= 1:  # impulso che viaggia sulla linea
+            u = ((lt - tj) * 0.8) % 1; L.ellipse((cx + (px - cx) * u - 7, cy + (py - cy) * u - 7, cx + (px - cx) * u + 7, cy + (py - cy) * u + 7), fill=WHITE + (al,))
+    # centro
+    ctr = spec.get("center")
+    if ctr:
+        e = ease_back((lt - t0) / 0.45)
+        if lt >= t0:
+            cs = s * 1.35 * max(0.05, e)
+            pedestal(L, cx, cy + cs * 0.55, cs * 1.5, NEON, int(al * min(1, e)))
+            tile_icon(lay, ctr[0], cx, cy - cs * 0.05, cs, col(ctr[2]) if len(ctr) > 2 else (36, 120, 226), a * min(1, e))
+            if len(ctr) > 1 and ctr[1]:
+                f = fit(L, ctr[1], "Tajawal-Black", s * 0.3, W0 * 0.4)
+                L.text((cx, cy + cs * 1.05), ctr[1], font=f, fill=WHITE + (int(al * min(1, e)),), anchor="mm", stroke_width=3, stroke_fill=(0, 0, 0))
+    # icone intorno
+    for j, (it, (px, py)) in enumerate(zip(its, pos)):
+        tj = t0 + 0.55 + gap * j
+        if lt < tj: continue
+        e = ease_back((lt - tj) / 0.45); aj = min(1, ease((lt - tj) / 0.25)); c = col(it[2]) if len(it) > 2 else [GOLD, GREEN, BLUE, RED, ORANGE][j % 5]
+        bob = math.sin((lt - tj) * 2.2 + j) * 5
+        ss = s * max(0.05, e)
+        pedestal(L, px, py + ss * 0.62, ss * 1.45, (0, 150, 160), int(al * aj))
+        tile_icon(lay, it[0], px, py + bob, ss, c, a * aj)
+        f = fit(L, it[1], "Tajawal-ExtraBold", s * 0.3, s * 2.3)
+        L.text((px, py + ss * 1.25), it[1], font=f, fill=WHITE + (int(al * aj),), anchor="mm", stroke_width=3, stroke_fill=(0, 0, 0))
+
+
+# ---------------- cards: griglia di card 3D che entrano, poi una viene ingrandita ----------------
+def draw_cards(lay, box, spec, lt, a=1.0):
+    """spec: cards = [[icona, titolo, sotto?, colore?], ...] (2-6), cols (default 2), focus (indice da ingrandire,
+    opzionale), focus_at (s, default dopo l'ultima card + 0.6), gap, t."""
+    x1, y1, x2, y2 = box; cs_ = spec["cards"]; n = len(cs_); cols = spec.get("cols", 2 if n > 1 else 1)
+    rows = math.ceil(n / cols); L = ImageDraw.Draw(lay); al = int(255 * a)
+    cw, ch = (x2 - x1) / cols, (y2 - y1) / rows; t0 = spec.get("t", 0.1); gap = spec.get("gap", 0.3)
+    foc = spec.get("focus"); fat = spec.get("focus_at", t0 + gap * n + 0.6)
+    ef = ease((lt - fat) / 0.5) if foc is not None else 0
+    # griglia luminosa di sfondo
+    for k in range(cols + 1):
+        xx = x1 + cw * k; L.line((xx, y1, xx, y2), fill=NEON + (int(al * 0.22 * (1 - ef)),), width=2)
+    for k in range(rows + 1):
+        yy = y1 + ch * k; L.line((x1, yy, x2, yy), fill=NEON + (int(al * 0.22 * (1 - ef)),), width=2)
+
+    def card(j, ccx, ccy, w, h, aj):
+        it = cs_[j]; c = col(it[3]) if len(it) > 3 else [BLUE, GREEN, GOLD, RED, ORANGE][j % 5]; A = int(al * aj)
+        L.rounded_rectangle((ccx - w / 2 + 10, ccy - h / 2 + 16, ccx + w / 2 + 10, ccy + h / 2 + 16), 26, fill=(0, 0, 0, int(A * 0.5)))
+        L.rounded_rectangle((ccx - w / 2, ccy - h / 2, ccx + w / 2, ccy + h / 2), 26, fill=(26, 34, 52, A), outline=c + (A,), width=4)
+        L.rounded_rectangle((ccx - w / 2 + 8, ccy - h / 2 + 8, ccx + w / 2 - 8, ccy - h / 2 + h * 0.16), 18, fill=(34, 44, 66, A))
+        s = min(w, h) * 0.38; tile_icon(lay, it[0], ccx, ccy - h * 0.14, s, c, a * aj)
+        f = fit(L, it[1], "Tajawal-Black", h * 0.12, w * 0.88)
+        L.text((ccx, ccy + h * 0.2), it[1], font=f, fill=WHITE + (A,), anchor="mm")
+        if len(it) > 2 and it[2]:
+            f2 = fit(L, it[2], "Tajawal-ExtraBold", h * 0.08, w * 0.86)
+            L.text((ccx, ccy + h * 0.34), it[2], font=f2, fill=c + (A,), anchor="mm")
+
+    for j in range(n):
+        tj = t0 + gap * j
+        if lt < tj or (foc == j and ef > 0): continue
+        e = ease_back((lt - tj) / 0.4); aj = min(1, ease((lt - tj) / 0.25)) * (1 - 0.75 * ef)
+        col_ = (cols - 1 - j % cols) if rtl() else j % cols
+        ccx, ccy = x1 + cw * (col_ + 0.5), y1 + ch * (j // cols + 0.5)
+        card(j, ccx, ccy + (1 - e) * 40, (cw - 30) * max(0.2, e), (ch - 30) * max(0.2, e), aj)
+    if foc is not None and lt >= t0 + gap * foc:
+        col_ = (cols - 1 - foc % cols) if rtl() else foc % cols
+        sx, sy = x1 + cw * (col_ + 0.5), y1 + ch * (foc // cols + 0.5)
+        bw, bh = (x2 - x1) * 0.72, (y2 - y1) * 0.72
+        w = (cw - 30) + (bw - cw + 30) * ef; h = (ch - 30) + (bh - ch + 30) * ef
+        card(foc, sx + ((x1 + x2) / 2 - sx) * ef, sy + ((y1 + y2) / 2 - sy) * ef, w, h, 1.0)
+
+
+DRAW = {"hub": draw_hub, "cards": draw_cards, "doc": draw_doc, "map": draw_map, "people": draw_people, "icons": draw_icons, "bars": draw_bars, "calendar": draw_calendar,
         "vs": draw_vs, "steps": draw_steps}
 
 

@@ -24,7 +24,7 @@ RED = (206, 43, 55); GREEN = (0, 166, 81); MGREEN = (0, 98, 51); WHITE = (245, 2
 GREY = (175, 175, 182); DIM = (95, 95, 102); GOLD = (236, 196, 96)
 # stile del giorno (engine/theme.py): sfondo, evidenziazione, colori dei numeri e delle barre
 TT = TH.pick(sys.argv[1] if len(sys.argv) > 1 else ""); GOLD = TT["gold"]; GREEN = TT["bar"]; MGREEN = TT["bar2"]
-V.configure(accent=GOLD)
+V.configure(accent=GOLD, neon=TT["neon"])
 LEAD, TAIL, OUTRO = 0.45, 0.45, 3.0
 _fc = {}
 

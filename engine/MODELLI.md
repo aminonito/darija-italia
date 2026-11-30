@@ -57,3 +57,15 @@ Foglio chiaro stilizzato di un documento italiano con le voci scritte come sul f
 - Usalo in 3-4 scene di FILA con lo stesso title/rows e focus diverso (conto alla rovescia 03 → 02 → 01): il foglio
   resta e lo spettatore impara a leggere il SUO documento. Esempi: BUSTA PAGA, CU, BOLLETTA LUCE, PERMESSO DI SOGGIORNO,
   RICEVUTA POSTE, CONTRATTO D'AFFITTO, CEDOLINO PENSIONE, ATTESTAZIONE ISEE, F24.
+
+## Stile neon 3D + hub + cards (30/11/2026, richiesta di Amine: "modelli come questo, alziamo la qualità")
+- MAPPE: dal 30/11 tutte le mappe sono in stile **neon 3D** (blocco con spessore, bordo luminoso del colore del giorno,
+  regioni a linee sottili). Il Marocco resta SEMPRE intero (check_morocco). `V.configure(mapstyle="flat")` solo per prove.
+- **hub**: centro + 3-6 icone 3D su piedistalli intorno, collegate da linee di luce che si accendono una alla volta.
+  `{"type":"hub","center":["building-bank","الإينبس"],"items":[["home","الدار"],["users","العائلة"],["file-text","الإيزي"],["coin-euro","الفلوس"]],"gap":0.45}`
+  Usalo per "chi/cosa è coinvolto", "cosa conta per…", "i 4 requisiti", "da dove arrivano i soldi".
+- **cards**: griglia di 2-6 card 3D (icona + titolo + riga in italiano/colore) che entrano una alla volta; con `focus`
+  una card viene ingrandita al centro (le altre si spengono).
+  `{"type":"cards","cards":[["briefcase","خدام","contratto"],["home","الدار","affitto"]],"cols":2,"focus":1,"focus_at":2.4}`
+  Usalo per tipi/categorie (tipi di permesso, tipi di contratto, bonus) e poi per zoomare su quello di cui si parla.
+- Icone disponibili: `ls assets/icons` (non inventare nomi: il render si ferma se l'icona non esiste).

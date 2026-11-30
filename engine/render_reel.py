@@ -31,7 +31,7 @@ def ease_back(x):
 R = json.load(open(sys.argv[1], encoding="utf-8")); S = R["scenes"]; BRAND = R.get("brand", BRAND)
 # stile del giorno (engine/theme.py): colori, sfondo, sottotitoli
 TT = TH.pick(sys.argv[1]); ACC = TT["accent"]; GOLD = TT["gold"]; GREY = TT["sub"]
-V.configure(accent=GOLD); print("stile del giorno:", TT["name"])
+V.configure(accent=GOLD, neon=TT["neon"]); print("stile del giorno:", TT["name"])
 with wave.open(sys.argv[2]) as w:
     sr = w.getframerate(); X = np.frombuffer(w.readframes(w.getnframes()), np.int16).astype(np.float32) / 32768
 nz = np.where(np.abs(X) > 0.01)[0]; X = X[max(0, nz[0] - int(.05 * sr)): nz[-1] + int(.15 * sr)]
