@@ -119,7 +119,8 @@
       "القوانين"
      ]
     ],
-    "gap": 0.8
+    "gap": 0.5,
+    "t": 0
    },
    "big": "",
    "sub": "GIURAMENTO"
@@ -130,15 +131,12 @@
    "v": {
     "type": "map",
     "view": "med",
-    "hl": [
-     "ITA",
-     "MAR"
+    "route": [
+     "Roma",
+     "Rabat"
     ],
-    "pins": [
-     "Rabat",
-     "Roma"
-    ],
-    "dur": 2.2
+    "pins": [],
+    "dur": 2.0
    },
    "big": "",
    "sub": ""
