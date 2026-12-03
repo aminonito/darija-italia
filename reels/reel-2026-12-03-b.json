@@ -10,18 +10,18 @@
    "v": {
     "type": "people",
     "people": [
-     "man",
-     "worker"
+     "worker",
+     "man"
     ],
     "say": [
      {
       "who": 0,
-      "text": "الأسورانس غالية",
+      "text": "غالية!",
       "at": 0.3
      },
      {
       "who": 1,
-      "text": "شوف الكلاسة ديال باباك",
+      "text": "والكلاسة ديال باباك؟",
       "at": 3.2,
       "bg": "green"
      }
@@ -110,7 +110,7 @@
     ]
    },
    "big": "",
-   "sub": "14 → 1"
+   "sub": "CLASSE 1 · NON 14"
   },
   {
    "hook": "رد البال",
@@ -130,8 +130,8 @@
      ]
     ],
     "cols": 2,
-    "focus": 0,
-    "focus_at": 1.0
+    "focus": 1,
+    "focus_at": 3.2
    },
    "big": "",
    "sub": ""
