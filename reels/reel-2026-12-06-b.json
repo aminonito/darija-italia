@@ -1,0 +1,167 @@
+{
+ "title": "فترة التجربة فالخدمة: 6 شهور ماكسيموم",
+ "brand": "مغاربة إيطاليا",
+ "voice": "Sadaltager",
+ "src_default": "D.Lgs. 104/2022 · art. 2096 c.c. · Money.it · Edotto · EC News",
+ "scenes": [
+  {
+   "hook": "فترة التجربة",
+   "text": "بديتي خدمة جديدة فإيطاليا؟ فالكونطرا كاينة فترة التجربة، وعندها قواعد.",
+   "v": {
+    "type": "people",
+    "people": [
+     "worker",
+     "office"
+    ],
+    "say": [
+     {
+      "who": 0,
+      "text": "بديت خدمة جديدة",
+      "at": 0.4
+     },
+     {
+      "who": 1,
+      "text": "عندك فترة التجربة",
+      "at": 2.6,
+      "bg": "green"
+     }
+    ]
+   },
+   "big": "",
+   "sub": "PERIODO DI PROVA"
+  },
+  {
+   "hook": "قرا الكونطرا ديالك",
+   "text": "أولا، التجربة خاصها تكون مكتوبة فالكونطرا، ولا الخدمة ديالك ثابتة من النهار الأول.",
+   "v": {
+    "type": "doc",
+    "title": "CONTRATTO DI LAVORO",
+    "rows": [
+     "MANSIONE",
+     "PATTO DI PROVA",
+     "DURATA DELLA PROVA",
+     "RECESSO"
+    ],
+    "focus": 1,
+    "tag": "03 · PATTO DI PROVA",
+    "done": [
+     0
+    ],
+    "warn": [],
+    "at": 0.4
+   },
+   "big": "",
+   "sub": "PATTO DI PROVA SCRITTO"
+  },
+  {
+   "hook": "شحال كتدوم؟",
+   "text": "ثانيا، فالكونطرا بلا مدة، التجربة ماكسيموم ستة ديال الشهور، ولا أقل حسب الكونطرا الجماعية.",
+   "v": {
+    "type": "doc",
+    "title": "CONTRATTO DI LAVORO",
+    "rows": [
+     "MANSIONE",
+     "PATTO DI PROVA",
+     "DURATA DELLA PROVA",
+     "RECESSO"
+    ],
+    "focus": 2,
+    "tag": "02 · MAX 6 MESI",
+    "done": [
+     0,
+     1
+    ],
+    "warn": [],
+    "at": 0.2
+   },
+   "big": "",
+   "sub": "TEMPO INDETERMINATO"
+  },
+  {
+   "hook": "بلا إنذار",
+   "text": "ثالثا، فهاد المدة، نتا ولا المعلم تقدرو تحبسو الخدمة فأي وقت، بلا إنذار وبلا تعويض.",
+   "v": {
+    "type": "doc",
+    "title": "CONTRATTO DI LAVORO",
+    "rows": [
+     "MANSIONE",
+     "PATTO DI PROVA",
+     "DURATA DELLA PROVA",
+     "RECESSO"
+    ],
+    "focus": 3,
+    "tag": "01 · RECESSO LIBERO",
+    "done": [
+     0,
+     1,
+     2
+    ],
+    "warn": [],
+    "at": 0.2
+   },
+   "big": "",
+   "sub": "SENZA PREAVVISO"
+  },
+  {
+   "hook": "الكونطرا المحدودة",
+   "text": "والكونطرا المحدودة؟ نهار واحد ديال التجربة على كل خمسطاش نهار. مثلا كونطرا ديال تلت شهور، يعني ستة ديال الأيام.",
+   "v": {
+    "type": "bars",
+    "bars": [
+     [
+      "3 شهور",
+      6,
+      "6"
+     ],
+     [
+      "6 شهور",
+      12,
+      "12"
+     ]
+    ]
+   },
+   "big": "",
+   "sub": "1 GIORNO OGNI 15 · MAX 15 / 30"
+  },
+  {
+   "hook": "رد البال",
+   "text": "وإلى تجددات ليك الكونطرا فنفس الخدمة، ما كايناش تجربة جديدة. والمرض ولا الأكسيدون كيمددو التجربة.",
+   "v": {
+    "type": "cards",
+    "cards": [
+     [
+      "file-text",
+      "التجديد",
+      "STESSE MANSIONI: NO"
+     ],
+     [
+      "stethoscope",
+      "المرض",
+      "PROVA PROLUNGATA"
+     ]
+    ],
+    "cols": 2,
+    "focus": 1,
+    "focus_at": 3.6
+   },
+   "big": "",
+   "sub": ""
+  },
+  {
+   "hook": "",
+   "big": "تابعنا",
+   "sub": "يوتيوب: الفيديو الكامل",
+   "text": "التجربة ديالك مكتوبة فالكونطرا؟ كتب لينا فالكومونتير، وصيفطو لشي واحد خاصو يعرف. والفيديو الكامل فاليوتيوب ديال مغاربة إيطاليا، تابعنا تما.",
+   "v": {
+    "type": "map",
+    "view": "med",
+    "route": [
+     "Milano",
+     "Casablanca"
+    ],
+    "pins": [],
+    "dur": 2.2
+   }
+  }
+ ]
+}
