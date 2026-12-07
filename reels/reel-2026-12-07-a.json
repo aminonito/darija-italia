@@ -61,7 +61,7 @@
      "icon": "x",
      "color": "red"
     },
-    "gap": 2.4
+    "gap": 1.2
    },
    "big": "",
    "sub": "SOLO POLIZZE ANNUALI · NO TACITO RINNOVO"
@@ -111,7 +111,8 @@
       "كتضاعف"
      ]
     ],
-    "gap": 0.9
+    "gap": 0.45,
+    "t": 0
    },
    "big": "",
    "sub": "SEQUESTRO · RECIDIVA: 1.732 - 6.928 €"
@@ -135,8 +136,8 @@
       "RCA"
      ]
     ],
-    "gap": 1.8,
-    "check_after": 0.8
+    "gap": 1.1,
+    "check_after": 0.6
    },
    "big": "",
    "sub": "PORTALE DELL'AUTOMOBILISTA · COPERTURA RCA"
