@@ -2,7 +2,7 @@
  "title": "العائلة فالمغرب؟ الخصم ديال الضريبة ما بقاش",
  "brand": "مغاربة إيطاليا",
  "voice": "Kore",
- "src_default": "Art. 12 c. 2-bis TUIR · L. 207/2024 · Fiscoetasse · InformazioneFiscale · EC News",
+ "src_default": "TUIR art. 12 c. 2-bis · Fiscoetasse · InformazioneFiscale",
  "scenes": [
   {
    "hook": "من 2025: بلا خصم",
@@ -126,11 +126,11 @@
       "الخصم"
      ]
     ],
-    "gap": 0.4,
+    "gap": 0.25,
     "t": 0
    },
    "big": "",
-   "sub": "REDDITO MAX 2.840,51 € (FIGLI FINO A 24 ANNI: 4.000 €)"
+   "sub": "REDDITO MAX 2.840,51 € · FIGLI FINO A 24 ANNI 4.000 €"
   },
   {
    "hook": "شنو دير؟",
