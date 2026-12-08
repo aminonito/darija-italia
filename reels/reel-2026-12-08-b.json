@@ -1,0 +1,172 @@
+{
+ "title": "مات ليك شي حد فالعائلة؟ 3 أيام مخلصين",
+ "brand": "مغاربة إيطاليا",
+ "voice": "Kore",
+ "src_default": "L. 53/2000 art. 4 · Fiscoetasse · Fiscomania · PMI.it",
+ "scenes": [
+  {
+   "hook": "3 أيام مخلصين",
+   "text": "مات ليك شي حد من العائلة فالمغرب؟ الله يرحمو. عندك الحق فتلت أيام ديال الغياب مخلصين، فالعام.",
+   "v": {
+    "type": "people",
+    "people": [
+     "worker",
+     "office"
+    ],
+    "say": [
+     {
+      "who": 0,
+      "text": "مات الواليد فالمغرب",
+      "at": 0.4
+     },
+     {
+      "who": 1,
+      "text": "عندك 3 أيام مخلصين",
+      "at": 4.0,
+      "bg": "green"
+     }
+    ]
+   },
+   "big": "",
+   "sub": "PERMESSO RETRIBUITO PER LUTTO"
+  },
+  {
+   "hook": "شكون؟",
+   "text": "على الراجل ولا المرا، حتى إلا كنتو مفارقين، الواليدين، الولاد، الخوت، الجدود، وولاد الولاد. حتى إلا ما ساكنينش معاك.",
+   "v": {
+    "type": "cards",
+    "cards": [
+     [
+      "heart",
+      "الزوج",
+      "CONIUGE"
+     ],
+     [
+      "user",
+      "الواليدين",
+      "GENITORI"
+     ],
+     [
+      "users",
+      "الولاد",
+      "FIGLI"
+     ],
+     [
+      "users",
+      "الخوت",
+      "FRATELLI"
+     ],
+     [
+      "user",
+      "الجدود",
+      "NONNI"
+     ],
+     [
+      "users",
+      "ولاد الولاد",
+      "NIPOTI"
+     ]
+    ],
+    "cols": 3
+   },
+   "big": "",
+   "sub": "PARENTI ENTRO IL 2° GRADO"
+  },
+  {
+   "hook": "فالمغرب؟",
+   "text": "والعائلة تقدر تكون فالمغرب، الحق هو هو.",
+   "v": {
+    "type": "map",
+    "view": "med",
+    "route": [
+     "Milano",
+     "Casablanca"
+    ],
+    "pins": [],
+    "dur": 2.0
+   },
+   "big": "",
+   "sub": "ANCHE PER UN DECESSO ALL'ESTERO"
+  },
+  {
+   "hook": "سبعة أيام",
+   "text": "خاصك تاخدهم فسبعة ديال الأيام من الوفاة. والسبت والحد والعطل، ما كيتحسبوش.",
+   "big": "7",
+   "sub": "ENTRO 7 GIORNI DAL DECESSO · SOLO GIORNI LAVORATIVI"
+  },
+  {
+   "hook": "مثال",
+   "text": "مثلا، مات الواليد نهار الخميس: تاخد الجمعة، والاثنين، والتلات. تلت أيام خدمة، وخمسة أيام باش تمشي وتجي.",
+   "v": {
+    "type": "steps",
+    "steps": [
+     [
+      "الجمعة",
+      "VEN"
+     ],
+     [
+      "الاثنين",
+      "LUN"
+     ],
+     [
+      "التلات",
+      "MAR"
+     ]
+    ],
+    "gap": 1.2,
+    "check_after": 0.6
+   },
+   "big": "",
+   "sub": "3 GIORNI DI LAVORO = 5 GIORNI DI CALENDARIO"
+  },
+  {
+   "hook": "الوراق",
+   "text": "قول للمعلم، وجيب شهادة الوفاة ولا الأوتوسيرتيفيكاتسيوني. والكونطرا الجماعية تقدر تعطيك كثر.",
+   "v": {
+    "type": "hub",
+    "center": [
+     "file-certificate",
+     "الوراق"
+    ],
+    "items": [
+     [
+      "phone",
+      "المعلم"
+     ],
+     [
+      "file-text",
+      "شهادة الوفاة"
+     ],
+     [
+      "clipboard-check",
+      "التصريح"
+     ],
+     [
+      "briefcase",
+      "الكونطرا"
+     ]
+    ],
+    "gap": 0.5,
+    "t": 0
+   },
+   "big": "",
+   "sub": "CERTIFICATO DI MORTE · AUTOCERTIFICAZIONE · CCNL"
+  },
+  {
+   "hook": "",
+   "big": "تابعنا",
+   "sub": "يوتيوب: الفيديو الكامل",
+   "text": "كنتي عارف هاد الحق؟ كتب إيه ولا لا فالكومونتير، وصيفطو لشي واحد خاصو يعرف. والفيديو الكامل فاليوتيوب ديال مغاربة إيطاليا، تابعنا تما.",
+   "v": {
+    "type": "map",
+    "view": "med",
+    "route": [
+     "Milano",
+     "Casablanca"
+    ],
+    "pins": [],
+    "dur": 2.2
+   }
+  }
+ ]
+}
