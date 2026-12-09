@@ -1,9 +1,6 @@
 {
  "model": "gemini-2.5-flash-preview-tts",
  "voice": "Orus",
- "ok": [
-  "D2",
-  "H2"
- ],
+ "ok": [],
  "errors": {}
 }
