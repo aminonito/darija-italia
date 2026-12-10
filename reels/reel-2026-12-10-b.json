@@ -1,0 +1,103 @@
+{
+ "title": "الفاتورة ديال الضو والغاز: الاستهلاك اللي فاتو عامين",
+ "brand": "مغاربة إيطاليا",
+ "voice": "Zephyr",
+ "src_default": "ARERA · QuiFinanza · Brocardi · L. 205/2017, L. 160/2019",
+ "scenes": [
+  {
+   "hook": "فاتورة قديمة؟ عامين",
+   "text": "جاتك فاتورة ديال الضو ولا الغاز فيها استهلاك قديم؟ اللي فاتو عامين، تقدر ما تخلصوش.",
+   "v": {
+    "type": "people",
+    "people": ["hijab", "man"],
+    "say": [
+     {"who": 0, "text": "جاتني فاتورة كبيرة", "at": 0.3},
+     {"who": 1, "text": "شوف التواريخ ديالها", "at": 3.0, "bg": "green"}
+    ]
+   },
+   "big": "",
+   "sub": "PRESCRIZIONE BIENNALE · CONSUMI OLTRE 2 ANNI"
+  },
+  {
+   "hook": "شكون معني؟",
+   "text": "هاد القاعدة كتخص الضو، الغاز والما، ديال الدار.",
+   "v": {
+    "type": "hub",
+    "center": ["receipt", "الفاتورة"],
+    "items": [["bolt", "الضو"], ["flame", "الغاز"], ["droplet", "الما"]],
+    "gap": 0.5,
+    "t": 0
+   },
+   "big": "",
+   "sub": "LUCE · GAS · ACQUA"
+  },
+  {
+   "hook": "شوف الفاتورة",
+   "text": "الشركة خاصها تبين هاد المبلغ بوحدو فالفاتورة، وتقول ليك بلي عندك الحق ما تخلصوش.",
+   "v": {
+    "type": "doc",
+    "title": "BOLLETTA LUCE E GAS",
+    "rows": ["PERIODO DI RIFERIMENTO", "CONSUMI OLTRE 2 ANNI", "TOTALE DA PAGARE"],
+    "focus": 1,
+    "tag": "CONSUMI OLTRE 2 ANNI",
+    "done": [0],
+    "warn": [],
+    "at": 0.3
+   },
+   "big": "",
+   "sub": "IMPORTI SEPARATI O FATTURA A PARTE"
+  },
+  {
+   "hook": "ماشي أوتوماتيك",
+   "text": "ولكن ماشي أوتوماتيك: خاصك تكتب شكاية للشركة بالبيك ولا بالراكوموندي، وتقول بلي كتطلب البريسكريتسيوني.",
+   "v": {
+    "type": "steps",
+    "steps": [["الشكاية للشركة", "RECLAMO"], ["البيك ولا الراكوموندي", "PEC · A/R"], ["حافظ على الوراق", "OK"]],
+    "gap": 1.3,
+    "check_after": 0.6
+   },
+   "big": "",
+   "sub": "ECCEPIRE LA PRESCRIZIONE PER ISCRITTO"
+  },
+  {
+   "hook": "مثال ديالنا",
+   "text": "مثال ديالنا: كونغواليو ديال ربعمية وتمانين أورو، فيه تلت مية ديال الاستهلاك القديم. مع الشكاية، كتخلص غير مية وتمانين.",
+   "v": {
+    "type": "vs",
+    "left": {"title": "بلا شكاية", "value": "480 €", "sub": "CONGUAGLIO", "icon": "receipt", "color": "red"},
+    "right": {"title": "مع الشكاية", "value": "180 €", "sub": "480 - 300", "icon": "check", "color": "green"},
+    "gap": 2.2,
+    "t": 0
+   },
+   "big": "",
+   "sub": "ESEMPIO NOSTRO · 300 € DI CONSUMI OLTRE 2 ANNI"
+  },
+  {
+   "hook": "رد البال",
+   "text": "رد البال: إلى جاتك رسالة رسمية ديال الخلاص، العامين كيبداو من جديد.",
+   "v": {
+    "type": "people",
+    "people": ["clerk", "woman"],
+    "say": [
+     {"who": 0, "text": "رسالة رسمية للخلاص", "at": 0.3, "bg": "red"},
+     {"who": 1, "text": "يعني الحساب من جديد", "at": 2.2}
+    ]
+   },
+   "big": "",
+   "sub": "MESSA IN MORA = IL TERMINE RIPARTE"
+  },
+  {
+   "hook": "",
+   "big": "تابعنا",
+   "sub": "يوتيوب: الفيديو الكامل",
+   "text": "جاتك شي فاتورة قديمة؟ كتب إيه ولا لا فالكومونتير، وصيفطو لشي واحد خاصو يعرف. والفيديو الكامل فاليوتيوب ديال مغاربة إيطاليا، تابعنا تما.",
+   "v": {
+    "type": "map",
+    "view": "med",
+    "route": ["Milano", "Casablanca"],
+    "pins": [],
+    "dur": 2.2
+   }
+  }
+ ]
+}
