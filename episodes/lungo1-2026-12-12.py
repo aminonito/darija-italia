@@ -47,13 +47,13 @@ BLOCKS = [
         left=dict(title="فالعام", value="720 €", sub="massimo 2026", icon="pig-money", color="green"), gap=3.0),
    dict(k="calendar", at="ولكن ماشي أوطوماتيكي", until="شكون اللي عندها الحق؟", box=WIDE, day=31, month=12, sub="domanda INPS"),
    dict(k="hub", at="شكون اللي عندها الحق؟", until="وشكون اللي ما عندهاش", box=HUBB, center=["heart", "الماما"],
-        items=[["briefcase", "خدامة", "green"], ["users", "جوج ولاد", "blue"], ["wallet", "تحت 40.000 €", "gold"], ["file-text", "الطلب", "red"]], gap=1.4),
+        items=[["briefcase", "خدامة", "green"], ["users", "جوج ولاد", "blue"], ["wallet", "الدخل", "gold"], ["file-text", "الطلب", "red"]], gap=1.4),
    dict(k="people", at="وشكون اللي ما عندهاش", until="شحال غادي تشدي؟", box=FULL, people=["hijab", "clerk"],
         say=[dict(who=0, text="أنا خدامة فالديور", at=0.8), dict(who=1, text="ماشي داخلة", at=4.5, bg="red")]),
    dict(k="bars", at="شحال غادي تشدي؟", until="والفلوس كتجي مرة وحدة", box=BAR, bars=[
      ["12 شهر", 720, "720 €", "green"], ["10 شهور", 600, "600 €", "gold"]]),
    dict(k="steps", at="والفلوس كتجي مرة وحدة", until="كيفاش تديري الطلب؟", box=WIDE, steps=[
-     ["مرة وحدة", "1"], ["بلا ضريبة", "0 €"], ["خارج الإيزي", "ISEE"]], gap=2.5, check_after=99),
+     ["مرة وحدة", "1"], ["بلا ضريبة", "0 €"], ["خارج الإيزي", "ISEE"]], gap=1.5, check_after=99),
    dict(k="icons", at="كيفاش تديري الطلب؟", until="وإلى الشرط ديال الولد", box=ICO, cols=3, items=[
      ["id", "SPID · CIE", "blue"], ["phone", "السيت ديال الإينبس", "gold"], ["users", "الباترونا", "green"]], gap=1.2),
    dict(k="calendar", at="وإلى الشرط ديال الولد", until="ونتي، ما تسنايش", box=L_BOX, day=31, month=1, sub="se il figlio nasce a dicembre"),
@@ -67,7 +67,7 @@ BLOCKS = [
    dict(k="chapter", num="02", title="الكارطا والإيزي", at=0.2, until="هادي كارطا ديال البوسطا"),
    dict(k="big", text="500 €", sub="Carta Dedicata a te · الماكلة", at="هادي كارطا ديال البوسطا", until="ما كتطلبهاش،"),
    dict(k="hub", at="ما كتطلبهاش،", until="ولكن كاين واحد التاريخ", box=HUBB, center=["credit-card", "الكارطا"],
-        items=[["building-bank", "الإينبس", "blue"], ["home", "الكوموني", "green"], ["file-text", "تحت 15.000 €", "gold"], ["users", "3 ولا كثر", "red"]], gap=1.2),
+        items=[["building-bank", "الإينبس", "blue"], ["home", "الكوموني", "green"], ["file-text", "الإيزي", "gold"], ["users", "3 ولا كثر", "red"]], gap=1.2),
    dict(k="calendar", at="ولكن كاين واحد التاريخ", until="ماشي ضروري تشري", box=WIDE, day=16, month=12, sub="prima spesa · باقي 4 أيام"),
    dict(k="steps", at="ماشي ضروري تشري", until="شكون ما عندوش الحق", box=WIDE, steps=[
      ["أول شرية", "16/12"], ["الباقي", "10/10/2027"]], gap=3.0, check_after=99),
@@ -103,7 +103,7 @@ BLOCKS = [
         right=dict(title="بلا تبديل", value="16-17/12", sub="assegno unico", icon="check", color="green"),
         left=dict(title="طلب جديد ولا تبديل", value="آخر الشهر", sub="IBAN · figlio · ISEE", icon="clock", color="gold"), gap=4.0),
    dict(k="steps", at="النازبي ديال دجنبر", until="ودابا الإيمو.", box=WIDE, steps=[
-     ["السيت ديال الإينبس", "1"], ["الفاسيكولو", "2"], ["التاريخ ديالك", "3"]], gap=2.0, check_after=99),
+     ["السيت ديال الإينبس", "1"], ["الفاسيكولو", "2"], ["التاريخ ديالك", "3"]], gap=1.5, check_after=99),
    dict(k="chapter", num="03", title="الإيمو: السالدو", at="ودابا الإيمو.", until="الدار اللي ساكن فيها"),
    dict(k="cards", at="الدار اللي ساكن فيها", until="والجزء الثاني ديال الإيمو", box=WIDE, cols=2, cards=[
      ["home", "الدار ديالك", "0 € · abitazione principale"], ["home-dollar", "دار ثانية", "IMU"],
@@ -112,7 +112,7 @@ BLOCKS = [
    dict(k="text", text="500 € × 1,05 × 160 × 0,86% = 722,40 €", at="مثال حسبناه حنا", until="إلى خلصتي النص", y=540, size=66),
    dict(k="bars", at="إلى خلصتي النص", until="ولكن كل كوموني", box=BAR, bars=[
      ["العام كامل", 722.4, "722,40 €", "gold"], ["يونيو", 361.2, "361,20 €", "blue"], ["دجنبر", 361.2, "361,20 €", "green"]]),
-   dict(k="map", view="north", pins=["Verona", "Brescia"], labels=False, at="ولكن كل كوموني", until="كيفاش تخلص؟", box=BIGMAP),
+   dict(k="map", view="north", pins=["Verona"], labels=False, at="ولكن كل كوموني", until="كيفاش تخلص؟", box=BIGMAP),
    dict(k="icons", at="كيفاش تخلص؟", until="وإلى فاتك التاريخ؟", box=ICO, cols=3, items=[
      ["building-bank", "البنكة", "blue"], ["mail", "البوسطا", "gold"], ["phone", "أونلاين", "green"]], gap=1.0),
    dict(k="people", at="وإلى فاتك التاريخ؟", until="والدار اللي فالمغرب؟", box=FULL, people=["worker", "clerk"],
@@ -125,7 +125,7 @@ BLOCKS = [
    dict(k="vs", at="نبداو بالأكيد.", until="ولكن الزيادة الكاملة", box=WIDE,
         right=dict(title="دابا", value="1.000 €", sub="lordi", icon="wallet", color="gold"),
         left=dict(title="يناير", value="1.032 €", sub="+3,2%", icon="trending-up", color="green"), gap=2.5),
-   dict(k="text", text="1.500 € → 1.548 € lordi (+3,2%)", at="وبانسيون ديال ألف وخمس مية", until="ولكن الزيادة الكاملة", y=880, size=48),
+   dict(k="text", text="da 1.500 € a 1.548 € lordi (+3,2%)", at="وبانسيون ديال ألف وخمس مية", until="ولكن الزيادة الكاملة", y=880, size=48),
    dict(k="bars", at="ولكن الزيادة الكاملة", until="ودابا المقترح الجديد", box=BAR, bars=[
      ["اليوم · 4 مرات", 2447.4, "2.447 €", "green"]]),
    dict(k="bars", at="ودابا المقترح الجديد", until="ولكن ردو البال، هادا", box=BAR, bars=[
@@ -199,15 +199,15 @@ BLOCKS = [
    dict(k="doc", at="الكوزالي، يعني", until="الكود فيسكال ديال حسن", box=DOCB, title="BONIFICO", rows=BON, focus=0, tag="04 · CAUSALE", done=[], warn=[], doc_at=0.0),
    dict(k="doc", at="الكود فيسكال ديال حسن", until="النومرو ديال البارتيتا", box=DOCB, title="BONIFICO", rows=BON, focus=1, tag="03 · CODICE FISCALE", done=[0], warn=[], doc_at=0.0),
    dict(k="doc", at="النومرو ديال البارتيتا", until="والمبلغ.", box=DOCB, title="BONIFICO", rows=BON, focus=2, tag="02 · PARTITA IVA", done=[0, 1], warn=[], doc_at=0.0),
-   dict(k="doc", at="والمبلغ.", until="الخطوة الخامسة: الإيمو.", box=DOCB, title="BONIFICO", rows=BON, focus=3, tag="01 · IMPORTO", done=[0, 1, 2], warn=[], doc_at=0.0),
-   dict(k="text", text="6.000 € × 50% ÷ 10 = 300 € / anno", at="نص ستة آلاف", until="الخطوة الخامسة: الإيمو.", y=880, size=48),
+   dict(k="doc", at="والمبلغ.", until="نص ستة آلاف", box=DOCB, title="BONIFICO", rows=BON, focus=3, tag="01 · IMPORTO", done=[0, 1, 2], warn=[], doc_at=0.0),
+   dict(k="text", text="6.000 € × 50% ÷ 10 = 300 € / anno", at="نص ستة آلاف", until="الخطوة الخامسة: الإيمو.", y=540, size=66),
    dict(k="cards", at="الخطوة الخامسة: الإيمو.", until="الخطوة السادسة:", box=WIDE, cols=2, cards=[
      ["home", "الدار ديالهم", "IMU 0 €"], ["home-dollar", "دار ثانية", "IMU"]], gap=2.0, focus=0, focus_at=4.0),
    dict(k="map", view="maroc", hl=["MAR"], pins=["Nador"], labels=True, at="الخطوة السادسة:", until="الخطوة السابعة: السفر.", box=BIGMAP),
    dict(k="map", **MED, route=["Bergamo", "Casablanca", "plane"], at="الخطوة السابعة: السفر.", until="والأخطاء اللي خاصهم", box=BIGMAP),
    dict(k="steps", at="والأخطاء اللي خاصهم", until="وزيد خطوة تامنة", box=WIDE, steps=[
      ["آخر نهار", "1"], ["الكاش", "2"], ["نسيان الناظور", "3"], ["ميساج كذاب", "4"]], gap=3.0, check_after=99, bad=True),
-   dict(k="calendar", at="وزيد خطوة تامنة", until="يعني التاريخ فات", box=L_BOX, day=10, month=12, sub="10/3/2027 − 90 giorni"),
+   dict(k="calendar", at="وزيد خطوة تامنة", until="يعني التاريخ فات", box=WIDE, day=10, month=12, sub="10/3/2027 − 90 giorni"),
    dict(k="people", at="يعني التاريخ فات", until="الحساب الكامل:", box=FULL, people=["worker", "clerk"],
         say=[dict(who=0, text="فات التاريخ؟", at=0.4), dict(who=1, text="دير الكيت دابا", at=3.0, bg="red")]),
    dict(k="vs", at="الحساب الكامل:", box=WIDE,
@@ -230,12 +230,12 @@ BLOCKS = [
    dict(k="map", view="maroc", hl=["MAR"], pins=["Casablanca"], labels=True, at="المكتب موجود فالدار البيضاء", until="والإيميل والصفحة", box=BIGMAP),
    dict(k="text", text="deskmdm@tamwilcom.ma · tamwilcom.ma/desk-mdm", at="والإيميل والصفحة", until="ومن المنتوجات", y=540, size=60),
    dict(k="hub", at="ومن المنتوجات", until="نصيحة ديالنا: قبل", box=HUBB, center=["building-bank", "تمويل مميز"],
-        items=[["percentage", "حتى 50%", "green"], ["coin-euro", "2% فالعام", "gold"], ["building-bank", "مع البنكة", "blue"], ["x", "ماشي للدار", "red"]], gap=1.3),
+        items=[["percentage", "حتى النص", "green"], ["coin-euro", "جوج فالمية", "gold"], ["building-bank", "مع البنكة", "blue"], ["x", "ماشي للدار", "red"]], gap=1.3),
    dict(k="warn", text="ما تعطي فلوس لحتى وسيط", at="نصيحة ديالنا: قبل", until="ودابا الدرهم."),
-   dict(k="vs", at="ودابا الدرهم.", until="ولكن قارن ديما", box=WIDE,
+   dict(k="vs", at="ودابا الدرهم.", until="والتحويلات ديال المغاربة", box=WIDE,
         right=dict(title="مع الأورو", value="مستقر", sub="26/11 - 2/12", icon="scale", color="green"),
         left=dict(title="مع الدولار", value="0,8%", sub="هبط", icon="trending-down", color="gold"), gap=3.0),
-   dict(k="big", text="≈ 116,8", sub="مليار درهم · تحويلات حتى أكتوبر", at="والتحويلات ديال المغاربة", until="ولكن قارن ديما"),
+   dict(k="big", text="116,8", sub="مليار درهم تقريبا · التحويلات حتى أكتوبر", at="والتحويلات ديال المغاربة", until="ولكن قارن ديما"),
    dict(k="vs", at="ولكن قارن ديما", until="وبما أن العطلة", box=WIDE,
         right=dict(title="البنكة", value="الصرف", sub="cambio", icon="building-bank", color="blue"),
         left=dict(title="الوكالة", value="المصاريف", sub="commissioni", icon="cash", color="gold"), gap=2.5),
