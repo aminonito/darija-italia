@@ -1,0 +1,29 @@
+{
+ "title": "قرا التيسيرا سانيتاريا: 3 حوايج",
+ "brand": "مغاربة إيطاليا",
+ "voice": "Kore",
+ "src_default": "Agenzia delle Entrate · Regione Lombardia · ASL Salerno · Money.it",
+ "scenes": [
+  {"hook": "قرا التيسيرا ديالك", "text": "عندك التيسيرا سانيتاريا؟ شدها وقرا معايا تلت ديال الحوايج، وحدة منهم مهمة إلى غادي للمغرب فالعطلة.",
+   "v": {"type": "people", "people": ["man", "hijab"], "say": [{"who": 0, "text": "شنو مكتوب فيها؟", "at": 0.3}, {"who": 1, "text": "يلاه نقراوها", "at": 3.0, "bg": "green"}]},
+   "big": "", "sub": "TESSERA SANITARIA · 3 VOCI"},
+  {"hook": "الكود فيسكال", "text": "الأولى، فالقدام: الكود فيسكال والسمية ديالك.",
+   "v": {"type": "doc", "title": "TESSERA SANITARIA", "rows": ["CODICE FISCALE", "DATA DI SCADENZA", "T.E.A.M. · RETRO"], "focus": 0, "tag": "03 · CODICE FISCALE", "done": [], "warn": [], "at": 0.2},
+   "big": "", "sub": "FRONTE"},
+  {"hook": "تاريخ السالية", "text": "التانية: تاريخ السالية. عادة كتبقى ست سنين، ولكن إلى عندك البيرميسو، كتسالي مع البيرميسو.",
+   "v": {"type": "doc", "title": "TESSERA SANITARIA", "rows": ["CODICE FISCALE", "DATA DI SCADENZA", "T.E.A.M. · RETRO"], "focus": 1, "tag": "02 · DATA DI SCADENZA", "done": [0], "warn": [], "at": 0.2},
+   "big": "", "sub": "STESSA SCADENZA DEL PERMESSO"},
+  {"hook": "اللور ديال الكارطا", "text": "التالتة، فاللور: الكارطا الأوروبية ديال الصحة. كتخدم فدول الاتحاد الأوروبي وشي دول قريبة، ولكن ماشي فالمغرب.",
+   "v": {"type": "doc", "title": "TESSERA SANITARIA", "rows": ["CODICE FISCALE", "DATA DI SCADENZA", "T.E.A.M. · RETRO"], "focus": 2, "tag": "01 · T.E.A.M.", "done": [0, 1], "warn": [2], "at": 0.2},
+   "big": "", "sub": "UE · NORVEGIA · ISLANDA · LIECHTENSTEIN · SVIZZERA"},
+  {"hook": "رد البال فالعطلة", "text": "فالعطلة فالمغرب، ما تحسبش عليها إلى مرضتي، وخمم فهادشي قبل ما تسافر.",
+   "v": {"type": "people", "people": ["woman", "man"], "say": [{"who": 0, "text": "مرضت فالمغرب", "at": 0.3, "bg": "red"}, {"who": 1, "text": "التيسيرا ما كتخدمش تما", "at": 1.8}]},
+   "big": "", "sub": "LA TEAM NON VALE IN MAROCCO"},
+  {"hook": "البيرميسو فالتجديد؟", "text": "والبيرميسو فالتجديد؟ سير للآ إس إل بالريسيفوتا، ومن بعد بالبيرميسو الجديد، باش تاخد كارطا جديدة.",
+   "v": {"type": "cards", "cards": [["receipt", "الريسيفوتا", "RICEVUTA"], ["building-hospital", "الآ إس إل", "ASL"], ["credit-card", "كارطا جديدة", "NUOVA TESSERA"]], "cols": 3, "gap": 0.9},
+   "big": "", "sub": ""},
+  {"hook": "", "big": "تابعنا", "sub": "يوتيوب: الفيديو الكامل",
+   "text": "شفتي التاريخ ديال الكارطا ديالك؟ كتب إيه ولا لا فالكومونتير. سيفي الفيديو وصيفطو لشي واحد خاصو يعرف. والفيديو الكامل فاليوتيوب ديال مغاربة إيطاليا، تابعنا تما.",
+   "v": {"type": "map", "view": "med", "route": ["Milano", "Casablanca"], "pins": [], "dur": 2.2}}
+ ]
+}
