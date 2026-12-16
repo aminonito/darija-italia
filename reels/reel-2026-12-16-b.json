@@ -71,8 +71,8 @@
     ],
     "cols": 2,
     "gap": 0.5,
-    "focus": 0,
-    "focus_at": 4.0
+    "focus": 3,
+    "focus_at": 5.0
    },
    "big": "",
    "sub": ""
@@ -83,17 +83,17 @@
    "v": {
     "type": "vs",
     "left": {
-     "title": "IMPIEGATO",
-     "value": "المعلم",
-     "sub": "DATORE",
-     "icon": "briefcase",
-     "color": "green"
-    },
-    "right": {
      "title": "OPERAIO",
      "value": "7 أيام",
      "sub": "INPS",
      "icon": "building-bank",
+     "color": "green"
+    },
+    "right": {
+     "title": "IMPIEGATO",
+     "value": "المعلم",
+     "sub": "DATORE",
+     "icon": "briefcase",
      "color": "green"
     },
     "gap": 1.2
@@ -131,18 +131,18 @@
    "v": {
     "type": "vs",
     "left": {
-     "title": "قول للمعلم",
-     "value": "27/6",
-     "sub": "2027",
-     "icon": "alert-triangle",
-     "color": "red"
-    },
-    "right": {
      "title": "الكونجي",
      "value": "5/7 · 19/7",
      "sub": "15 GIORNI",
      "icon": "calendar",
      "color": "green"
+    },
+    "right": {
+     "title": "قول للمعلم",
+     "value": "27/6",
+     "sub": "2027",
+     "icon": "alert-triangle",
+     "color": "red"
     },
     "gap": 1.6
    },
