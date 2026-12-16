@@ -1,0 +1,168 @@
+{
+ "title": "الخطية ديال الطوموبيل: 60 يوم باش تطعن فيها",
+ "brand": "مغاربة إيطاليا",
+ "voice": "Orus",
+ "src_default": "Codice della strada artt. 201, 203, 204-bis · SicurAUTO · PMI.it · Motor1",
+ "scenes": [
+  {
+   "hook": "60 يوم باش تطعن",
+   "text": "عندك خطية ديال الطوموبيل وكتشوف بلي غالطة؟ عندك ستين يوم باش تطعن فيها، فما تخلصهاش دغيا.",
+   "v": {
+    "type": "people",
+    "people": [
+     "man",
+     "woman"
+    ],
+    "say": [
+     {
+      "who": 0,
+      "text": "الخطية غالطة!",
+      "at": 0.3
+     },
+     {
+      "who": 1,
+      "text": "تقدر تطعن فيها",
+      "at": 3.0,
+      "bg": "green"
+     }
+    ]
+   },
+   "big": "",
+   "sub": "RICORSO MULTA"
+  },
+  {
+   "hook": "03 · التاريخ",
+   "text": "أولا شوف التاريخ. إلى ما وقفوكش فالبلاصة، الخطية خاصها توصلك فتسعين يوم من المخالفة. من بعد، تقدر تطعن فيها.",
+   "v": {
+    "type": "doc",
+    "title": "VERBALE",
+    "rows": [
+     "DATA VIOLAZIONE",
+     "DATA NOTIFICA",
+     "IMPORTO",
+     "RICORSO"
+    ],
+    "focus": 1,
+    "tag": "03 · 90 GIORNI",
+    "done": [],
+    "warn": [],
+    "at": 0.3
+   },
+   "big": "",
+   "sub": "DATA NOTIFICA"
+  },
+  {
+   "hook": "02 · الثمن",
+   "text": "تانيا، إلى خلصتي الخطية، حتى بالتخفيض، ما بقاش عندك الحق فالريكورسو.",
+   "v": {
+    "type": "doc",
+    "title": "VERBALE",
+    "rows": [
+     "DATA VIOLAZIONE",
+     "DATA NOTIFICA",
+     "IMPORTO",
+     "RICORSO"
+    ],
+    "focus": 2,
+    "tag": "02 · IMPORTO",
+    "done": [
+     1
+    ],
+    "warn": [
+     2
+    ],
+    "at": 0.1
+   },
+   "big": "",
+   "sub": "IMPORTO"
+  },
+  {
+   "hook": "01 · الريكورسو",
+   "text": "تالتا، الريكورسو: عندك جوج طرق.",
+   "v": {
+    "type": "doc",
+    "title": "VERBALE",
+    "rows": [
+     "DATA VIOLAZIONE",
+     "DATA NOTIFICA",
+     "IMPORTO",
+     "RICORSO"
+    ],
+    "focus": 3,
+    "tag": "01 · RICORSO",
+    "done": [
+     1
+    ],
+    "warn": [
+     2
+    ],
+    "at": 0.1
+   },
+   "big": "",
+   "sub": "RICORSO"
+  },
+  {
+   "hook": "جوج طرق",
+   "text": "عند البريفيتورا فستين يوم، وبلاش. ولا عند قاضي السلم فتلاتين يوم، وكتخلص تلاتة وأربعين أورو.",
+   "v": {
+    "type": "cards",
+    "cards": [
+     [
+      "building-bank",
+      "البريفيتورا",
+      "60 GIORNI · 0 €"
+     ],
+     [
+      "scale",
+      "قاضي السلم",
+      "30 GIORNI · 43 €"
+     ]
+    ],
+    "cols": 2,
+    "gap": 2.4
+   },
+   "big": "",
+   "sub": ""
+  },
+  {
+   "hook": "مثال",
+   "text": "مثال: وصلاتك نهار عشرة دجنبر. البريفيتورا حتى تمنية فبراير، والقاضي حتى تسعة يناير. ورد البال: إلى رفضات البريفيتورا، تقدر تخلص الضعف.",
+   "v": {
+    "type": "vs",
+    "left": {
+     "title": "قاضي السلم",
+     "value": "9/1/2027",
+     "sub": "30 GIORNI",
+     "icon": "scale",
+     "color": "red"
+    },
+    "right": {
+     "title": "البريفيتورا",
+     "value": "8/2/2027",
+     "sub": "60 GIORNI",
+     "icon": "building-bank",
+     "color": "green"
+    },
+    "gap": 1.6
+   },
+   "big": "",
+   "sub": "NOTIFICA 10/12/2026"
+  },
+  {
+   "hook": "",
+   "big": "تابعنا",
+   "sub": "يوتيوب: الفيديو الكامل",
+   "text": "عمرك طعنتي فشي خطية؟ كتب إيه ولا لا فالكومونتير. سيفي الفيديو وصيفطو لشي واحد خاصو يعرف. والفيديو الكامل فاليوتيوب ديال مغاربة إيطاليا، تابعنا تما.",
+   "v": {
+    "type": "map",
+    "view": "med",
+    "route": [
+     "Milano",
+     "Casablanca"
+    ],
+    "pins": [],
+    "dur": 2.2
+   }
+  }
+ ]
+}
