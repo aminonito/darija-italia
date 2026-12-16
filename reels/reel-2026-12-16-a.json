@@ -2,7 +2,7 @@
  "title": "الخطية ديال الطوموبيل: 60 يوم باش تطعن فيها",
  "brand": "مغاربة إيطاليا",
  "voice": "Orus",
- "src_default": "Codice della strada artt. 201, 203, 204-bis · SicurAUTO · PMI.it · Motor1",
+ "src_default": "Codice della strada · SicurAUTO · PMI.it",
  "scenes": [
   {
    "hook": "60 يوم باش تطعن",
@@ -119,7 +119,7 @@
      ]
     ],
     "cols": 2,
-    "gap": 2.4
+    "gap": 1.5
    },
    "big": "",
    "sub": ""
