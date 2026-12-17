@@ -99,11 +99,13 @@
     "left": {
      "title": "العادي",
      "value": "300 €",
+     "sub": "≤ 30.987 €",
      "color": "blue"
     },
     "right": {
-     "title": "الشباب 20 - 31",
+     "title": "الشباب",
      "value": "2.000 €",
+     "sub": "20-31 ANNI",
      "color": "green"
     },
     "gap": 1.5
@@ -130,7 +132,7 @@
       "RIMBORSO"
      ]
     ],
-    "gap": 1.4
+    "gap": 0.9
    },
    "big": "",
    "sub": ""
