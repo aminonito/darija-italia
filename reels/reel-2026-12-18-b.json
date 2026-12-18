@@ -48,16 +48,16 @@
    "v": {
     "type": "vs",
     "left": {
-     "title": "قبل",
-     "value": "80 €",
-     "sub": "PREZZO",
-     "color": "blue"
-    },
-    "right": {
      "title": "فالصولد",
      "value": "48 €",
      "sub": "SALDO",
      "color": "green"
+    },
+    "right": {
+     "title": "قبل",
+     "value": "80 €",
+     "sub": "PREZZO",
+     "color": "blue"
     },
     "gap": 2.5
    },
