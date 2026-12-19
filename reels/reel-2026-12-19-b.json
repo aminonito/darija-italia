@@ -110,12 +110,12 @@
     "type": "cards",
     "cards": [
      [
-      "clock",
+      "droplet",
       "طقس خايب بزاف",
       "METEO ESTREMO"
      ],
      [
-      "ticket",
+      "alert-triangle",
       "كارثة طبيعية",
       "CALAMITÀ"
      ]
