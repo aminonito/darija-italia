@@ -1,9 +1,6 @@
 {
  "model": "gemini-2.5-flash-preview-tts",
  "voice": "Sulafat",
- "ok": [
-  "G",
-  "H"
- ],
+ "ok": [],
  "errors": {}
 }
