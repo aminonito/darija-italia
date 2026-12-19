@@ -4,44 +4,167 @@
  "voice": "Sulafat",
  "src_default": "L. 199/2025 art. 1 c. 10-11 · Agenzia Entrate circ. 2/E 2026",
  "scenes": [
-  {"hook": "خدام نهار 25 دجنبر؟",
+  {
+   "hook": "خدام نهار 25 دجنبر؟",
    "text": "خدام نهار خمسة وعشرين دجنبر، ولا فالليل؟ هاد العام، الزيادة ديالك عليها غير خمسطاش فالمية ديال الضريبة.",
-   "v": {"type": "people", "people": ["worker", "woman"],
-         "say": [{"who": 0, "text": "خدام فالعيد", "at": 0.3},
-                 {"who": 1, "text": "والضريبة؟", "at": 2.6, "bg": "red"}]},
-   "big": "", "sub": "LAVORO FESTIVO E NOTTURNO"},
-  {"hook": "شنو كيدخل؟",
+   "v": {
+    "type": "people",
+    "people": [
+     "worker",
+     "woman"
+    ],
+    "say": [
+     {
+      "who": 0,
+      "text": "خدام فالعيد",
+      "at": 0.3
+     },
+     {
+      "who": 1,
+      "text": "والضريبة؟",
+      "at": 2.6,
+      "bg": "red"
+     }
+    ]
+   },
+   "big": "",
+   "sub": "LAVORO FESTIVO E NOTTURNO"
+  },
+  {
+   "hook": "شنو كيدخل؟",
    "text": "كتشمل الزيادات ديال الليل، والعيد، ونهار الراحة، والتورنو، اللي فالكونطرا.",
-   "v": {"type": "hub", "center": ["percentage", "15%"],
-         "items": [["clock", "الليل"], ["calendar", "العيد"], ["home", "نهار الراحة"], ["building-factory", "التورنو"]],
-         "gap": 0.6},
-   "big": "", "sub": "MAGGIORAZIONI DA CCNL"},
-  {"hook": "الحد فالعام",
+   "v": {
+    "type": "hub",
+    "center": [
+     "percentage",
+     "15%"
+    ],
+    "items": [
+     [
+      "clock",
+      "الليل"
+     ],
+     [
+      "calendar",
+      "العيد"
+     ],
+     [
+      "home",
+      "نهار الراحة"
+     ],
+     [
+      "building-factory",
+      "التورنو"
+     ]
+    ],
+    "gap": 0.4
+   },
+   "big": "",
+   "sub": ""
+  },
+  {
+   "hook": "الحد فالعام",
    "text": "حتى لألف وخمس مية أورو فالعام، بلاصة الإيربيف والأديسيونالي. اللي فوق، ضريبة عادية.",
-   "big": "1.500", "sub": "EURO / ANNO AL 15%"},
-  {"hook": "مثال",
+   "big": "1.500",
+   "sub": "EURO / ANNO AL 15%"
+  },
+  {
+   "hook": "مثال",
    "text": "مثلا، ألف أورو ديال الزيادات: مية وخمسين أورو ديال الضريبة، بلاصة ميتين وتلاتين ولا كثر.",
-   "v": {"type": "vs",
-         "left": {"title": "العادية", "value": "230", "sub": "EURO · IRPEF 23%", "icon": "receipt-tax", "color": "red"},
-         "right": {"title": "الخاصة", "value": "150", "sub": "EURO · 15%", "icon": "pig-money", "color": "gold"},
-         "gap": 1.0},
-   "big": "", "sub": "1.000 EURO DI MAGGIORAZIONI"},
-  {"hook": "شكون؟",
+   "v": {
+    "type": "vs",
+    "left": {
+     "title": "العادية",
+     "value": "230",
+     "sub": "EURO · IRPEF 23%",
+     "icon": "receipt-tax",
+     "color": "red"
+    },
+    "right": {
+     "title": "الخاصة",
+     "value": "150",
+     "sub": "EURO · 15%",
+     "icon": "pig-money",
+     "color": "gold"
+    },
+    "gap": 1.0
+   },
+   "big": "",
+   "sub": "1.000 EURO DI MAGGIORAZIONI"
+  },
+  {
+   "hook": "شكون؟",
    "text": "شكون؟ اللي خدام فالقطاع الخاص، والدخل ديالو العام اللي فات ما فاتش أربعين ألف أورو. الريسطورات والسياحة عندهم قاعدة أخرى.",
-   "v": {"type": "cards", "cols": 2, "gap": 0.9,
-         "cards": [["briefcase", "القطاع الخاص", "SETTORE PRIVATO"],
-                   ["report-money", "الدخل", "MAX 40.000 € (2025)"],
-                   ["building-store", "الريسطورات", "ESCLUSI"],
-                   ["plane", "السياحة", "ESCLUSI"]]},
-   "big": "", "sub": ""},
-  {"hook": "بلا طلب",
+   "v": {
+    "type": "cards",
+    "cols": 2,
+    "gap": 0.45,
+    "cards": [
+     [
+      "briefcase",
+      "القطاع الخاص",
+      "SETTORE PRIVATO"
+     ],
+     [
+      "report-money",
+      "الدخل",
+      "MAX 40.000 € (2025)"
+     ],
+     [
+      "building-store",
+      "الريسطورات",
+      "ESCLUSI"
+     ],
+     [
+      "plane",
+      "السياحة",
+      "ESCLUSI"
+     ]
+    ],
+    "t": 0
+   },
+   "big": "",
+   "sub": ""
+  },
+  {
+   "hook": "بلا طلب",
    "text": "ما خاصك تطلب والو، المعلم كيديرها بوحدو. شوف البوستا باغا ديال دجنبر.",
-   "v": {"type": "steps", "gap": 1.0,
-         "steps": [["بلا طلب", "NO DOMANDA"], ["المعلم كيديرها", "AUTOMATICO"], ["شوف البوستا باغا", "DICEMBRE"]]},
-   "big": "", "sub": ""},
-  {"hook": "",
-   "big": "تابعنا", "sub": "يوتيوب: الفيديو الكامل",
+   "v": {
+    "type": "steps",
+    "gap": 0.4,
+    "steps": [
+     [
+      "بلا طلب",
+      "NO DOMANDA"
+     ],
+     [
+      "المعلم كيديرها",
+      "AUTOMATICO"
+     ],
+     [
+      "شوف البوستا باغا",
+      "DICEMBRE"
+     ]
+    ]
+   },
+   "big": "",
+   "sub": ""
+  },
+  {
+   "hook": "",
+   "big": "تابعنا",
+   "sub": "يوتيوب: الفيديو الكامل",
    "text": "خدام فالعيد؟ كتب إيه ولا لا فالكومونتير. صيفطو لشي واحد خاصو يعرف، والفيديو الكامل فاليوتيوب ديال مغاربة إيطاليا.",
-   "v": {"type": "map", "view": "med", "route": ["Milano", "Casablanca"], "pins": [], "dur": 2.2}}
+   "v": {
+    "type": "map",
+    "view": "med",
+    "route": [
+     "Milano",
+     "Casablanca"
+    ],
+    "pins": [],
+    "dur": 2.2
+   }
+  }
  ]
 }
