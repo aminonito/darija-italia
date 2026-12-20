@@ -7,16 +7,38 @@
   {
    "hook": "قبل 11 يناير",
    "text": "كتخدمي فالديور ولا بادانطي؟ الكونتريبوطي ديال أكتوبر حتى دجنبر، خاص المعلم يخلصهم قبل حداش يناير.",
-   "v": {"type": "people", "people": ["hijab", "elder"],
-         "say": [{"who": 0, "text": "خدامة بادانطي", "at": 0.3},
-                 {"who": 1, "text": "والكونتريبوطي؟", "at": 2.6, "bg": "red"}]},
+   "v": {
+    "type": "people",
+    "people": [
+     "hijab",
+     "elder"
+    ],
+    "say": [
+     {
+      "who": 0,
+      "text": "خدامة بادانطي",
+      "at": 0.3
+     },
+     {
+      "who": 1,
+      "text": "والكونتريبوطي؟",
+      "at": 2.6,
+      "bg": "red"
+     }
+    ]
+   },
    "big": "",
    "sub": "CONTRIBUTI COLF E BADANTI"
   },
   {
    "hook": "علاش 11؟",
    "text": "عادة الأجل هو من واحد حتى عشرة يناير، ولكن هاد العام العشرة جات نهار الحد، فالأجل كيولي الاثنين حداش يناير.",
-   "v": {"type": "calendar", "day": 11, "month": 1, "sub": "الاثنين · 2027"},
+   "v": {
+    "type": "calendar",
+    "day": 11,
+    "month": 1,
+    "sub": "الاثنين · 2027"
+   },
    "big": "",
    "sub": "4° TRIMESTRE 2026"
   },
@@ -29,29 +51,80 @@
   {
    "hook": "علاش مهمين؟",
    "text": "هاد الكونتريبوطي هوما السيمانات اللي كيتحسبو ليك فالبانسيون ديالك.",
-   "v": {"type": "hub", "center": ["coin-euro", "الكونتريبوطي"],
-         "items": [["calendar", "السيمانات"], ["wallet", "البانسيون"], ["user", "باسمك"], ["file-text", "الإينبس"]],
-         "gap": 0.4},
+   "v": {
+    "type": "hub",
+    "center": [
+     "coin-euro",
+     "الكونتريبوطي"
+    ],
+    "items": [
+     [
+      "calendar",
+      "السيمانات"
+     ],
+     [
+      "wallet",
+      "البانسيون"
+     ],
+     [
+      "user",
+      "باسمك"
+     ],
+     [
+      "file-text",
+      "الإينبس"
+     ]
+    ],
+    "gap": 0.4
+   },
    "big": "",
    "sub": ""
   },
   {
    "hook": "كيفاش تشوفيهم؟",
    "text": "باش تتأكدي، دخلي لسيت الإينبس بالسبيد ولا الكارطا، فالكاسيتو ديال الخدمة فالديور، وشوفي الإيستراطو كونطو ديالك.",
-   "v": {"type": "steps", "gap": 0.6,
-         "steps": [["السبيد ولا الكارطا", "SPID / CIE"],
-                   ["الكاسيتو", "CASSETTO PREVIDENZIALE"],
-                   ["الإيستراطو كونطو", "ESTRATTO CONTO"]]},
+   "v": {
+    "type": "steps",
+    "gap": 0.5,
+    "steps": [
+     [
+      "السبيد ولا الكارطا",
+      "SPID / CIE"
+     ],
+     [
+      "الكاسيتو",
+      "CASSETTO"
+     ],
+     [
+      "الإيستراطو كونطو",
+      "ESTRATTO"
+     ]
+    ]
+   },
    "big": "",
-   "sub": ""
+   "sub": "CASSETTO PREVIDENZIALE · ESTRATTO CONTO"
   },
   {
    "hook": "إلى تعطل؟",
    "text": "وإلى خلص المعلم من بعد الأجل، كتجيه خطية على التأخير، من النهار اللي من بعد الأجل.",
-   "v": {"type": "vs",
-         "left": {"title": "فالوقت", "value": "11/01", "sub": "OK", "icon": "check", "color": "gold"},
-         "right": {"title": "معطل", "value": "12/01", "sub": "SANZIONI", "icon": "alert-triangle", "color": "red"},
-         "gap": 1.2},
+   "v": {
+    "type": "vs",
+    "left": {
+     "title": "معطل",
+     "value": "12/01",
+     "sub": "SANZIONI",
+     "icon": "alert-triangle",
+     "color": "red"
+    },
+    "right": {
+     "title": "فالوقت",
+     "value": "11/01",
+     "sub": "OK",
+     "icon": "check",
+     "color": "gold"
+    },
+    "gap": 1.2
+   },
    "big": "",
    "sub": "DATORE DI LAVORO DOMESTICO"
   },
@@ -60,7 +133,16 @@
    "big": "تابعنا",
    "sub": "يوتيوب: الفيديو الكامل",
    "text": "المعلم ديالك خلص فالوقت؟ كتب إيه ولا لا فالكومونتير. صيفطو لشي واحد خاصو يعرف، والفيديو الكامل فاليوتيوب ديال مغاربة إيطاليا.",
-   "v": {"type": "map", "view": "med", "route": ["Milano", "Casablanca"], "pins": [], "dur": 2.2}
+   "v": {
+    "type": "map",
+    "view": "med",
+    "route": [
+     "Milano",
+     "Casablanca"
+    ],
+    "pins": [],
+    "dur": 2.2
+   }
   }
  ]
 }
