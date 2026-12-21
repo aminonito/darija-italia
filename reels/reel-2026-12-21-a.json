@@ -2,7 +2,7 @@
  "title": "التجمع العائلي 2027: الدخل الجديد",
  "brand": "مغاربة إيطاليا",
  "voice": "Charon",
- "src_default": "Art. 29 D.Lgs. 286/1998 · GU n. 274 del 24/11/2026 · PMI.it · QuiFinanza",
+ "src_default": "Art. 29 TUI · GU 24/11/2026 · PMI.it · QuiFinanza",
  "scenes": [
   {
    "hook": "التجمع العائلي 2027",
@@ -105,7 +105,7 @@
      ]
     ],
     "cols": 3,
-    "gap": 0.6
+    "gap": 0.2
    },
    "big": "",
    "sub": ""
@@ -133,7 +133,7 @@
       "الإيدونيتا"
      ]
     ],
-    "gap": 0.6
+    "gap": 0.4
    },
    "big": "",
    "sub": "IMPORTI PROVVISORI · IDONEITÀ ALLOGGIATIVA"
