@@ -45,22 +45,26 @@
      [
       "check",
       "صحيحة",
-      "CORRISPONDENZA"
+      "CORRISPONDENZA",
+      "green"
      ],
      [
       "alert-triangle",
       "قريبة",
-      "PARZIALE"
+      "PARZIALE",
+      "gold"
      ],
      [
       "x",
       "ماشي هي",
-      "NESSUNA"
+      "NESSUNA",
+      "red"
      ],
      [
       "clock",
       "ما تقداش",
-      "NON POSSIBILE"
+      "NON POSSIBILE",
+      "blue"
      ]
     ],
     "cols": 2,
