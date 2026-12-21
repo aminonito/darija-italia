@@ -1,0 +1,149 @@
+{
+ "title": "قبل البونيفيكو: البنك كيتأكد من السمية",
+ "brand": "مغاربة إيطاليا",
+ "voice": "Charon",
+ "src_default": "Banca d'Italia · Reg. UE 2024/886 · ABI · Sky TG24",
+ "scenes": [
+  {
+   "hook": "قبل ما تخلص",
+   "text": "غادي تصيفط بونيفيكو لمول الدار؟ البنك ولا كيتأكد ليك من السمية قبل ما تخلص.",
+   "v": {
+    "type": "people",
+    "people": [
+     "man",
+     "hijab"
+    ],
+    "say": [
+     {
+      "who": 0,
+      "text": "صيفطت الكرا",
+      "at": 0.3
+     },
+     {
+      "who": 1,
+      "text": "للسمية الصحيحة؟",
+      "at": 2.4,
+      "bg": "red"
+     }
+    ]
+   },
+   "big": "",
+   "sub": "VERIFICA DEL BENEFICIARIO"
+  },
+  {
+   "hook": "من أكتوبر 2025",
+   "text": "من أكتوبر ألفين وخمسة وعشرين، فكل بونيفيكو بالأورو، البنك كيقارن السمية مع الإيبان، بلا خلاص زايد.",
+   "big": "VoP",
+   "sub": "BONIFICO ORDINARIO E ISTANTANEO · 9/10/2025"
+  },
+  {
+   "hook": "4 نتائج",
+   "text": "والجواب: صحيحة، قريبة، ماشي هي، ولا ما قدرش يتأكد.",
+   "v": {
+    "type": "cards",
+    "cards": [
+     [
+      "check",
+      "صحيحة",
+      "CORRISPONDENZA"
+     ],
+     [
+      "alert-triangle",
+      "قريبة",
+      "PARZIALE"
+     ],
+     [
+      "x",
+      "ماشي هي",
+      "NESSUNA"
+     ],
+     [
+      "clock",
+      "ما تقداش",
+      "NON POSSIBILE"
+     ]
+    ],
+    "cols": 2,
+    "focus": 2,
+    "focus_at": 4.2
+   },
+   "big": "",
+   "sub": ""
+  },
+  {
+   "hook": "ماشي هي؟",
+   "text": "إلى قال ليك ماشي هي، البونيفيكو ما كيتبلوكاش، ولكن إلى كملتي، المسؤولية عليك.",
+   "v": {
+    "type": "vs",
+    "left": {
+     "title": "كملتي",
+     "value": "!",
+     "sub": "RESPONSABILITÀ TUA",
+     "icon": "alert-triangle",
+     "color": "red"
+    },
+    "right": {
+     "title": "وقفتي وسولتي",
+     "value": "OK",
+     "sub": "CONTROLLA",
+     "icon": "phone",
+     "color": "green"
+    },
+    "gap": 1.2
+   },
+   "big": "",
+   "sub": "NON CORRISPONDE"
+  },
+  {
+   "hook": "الإستانطانيو",
+   "text": "والإستانطانيو ما كيتلغاش من بعد، وما خاصوش يكون أغلى من العادي.",
+   "v": {
+    "type": "hub",
+    "center": [
+     "bolt",
+     "الإستانطانيو"
+    ],
+    "items": [
+     [
+      "x",
+      "ما كيتلغاش"
+     ],
+     [
+      "coin-euro",
+      "نفس الثمن"
+     ],
+     [
+      "building-bank",
+      "البنك"
+     ]
+    ],
+    "gap": 0.6
+   },
+   "big": "",
+   "sub": "BONIFICO ISTANTANEO · NON ANNULLABILE"
+  },
+  {
+   "hook": "للمغرب؟",
+   "text": "هادشي غير للبونيفيكو بالأورو فأوروبا. للمغرب، تأكد بيدك من السمية.",
+   "v": {
+    "type": "map",
+    "view": "med",
+    "route": [
+     "Milano",
+     "Casablanca",
+     "plane"
+    ],
+    "pins": [],
+    "dur": 2.2
+   },
+   "big": "",
+   "sub": "SOLO BONIFICI IN EURO · AREA SEPA"
+  },
+  {
+   "hook": "",
+   "big": "تابعنا",
+   "sub": "يوتيوب: الفيديو الكامل",
+   "text": "عمرك صيفطتي لسمية غالطة؟ كتب إيه ولا لا. سيفي الفيديو وصيفطو لشي واحد خاصو يعرف، والفيديو الكامل فاليوتيوب ديال مغاربة إيطاليا، تابعنا تما."
+  }
+ ]
+}
