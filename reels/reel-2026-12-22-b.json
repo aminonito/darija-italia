@@ -2,7 +2,7 @@
  "title": "هدية من المعلم: حتى 2.000 أورو بلا ضرائب",
  "brand": "مغاربة إيطاليا",
  "voice": "Kore",
- "src_default": "L. 207/2024 · Sky TG24 · LeggiOggi · QuiFinanza · InformazioneFiscale",
+ "src_default": "L. 207/2024 · Sky TG24 · LeggiOggi · QuiFinanza",
  "scenes": [
   {
    "hook": "هدية من المعلم",
@@ -32,7 +32,7 @@
   },
   {
    "hook": "1.000 ولا 2.000",
-   "text": "فألفين وستة وعشرين، الحد هو ألف أورو فالعام، وألفين أورو إلى عندك ولاد على عاتقك.",
+   "text": "الحد هو ألف أورو فالعام، وألفين أورو إلى عندك ولاد على عاتقك.",
    "v": {
     "type": "bars",
     "bars": [
@@ -50,7 +50,7 @@
     ]
    },
    "big": "",
-   "sub": "FIGLI A CARICO · 2025-2027"
+   "sub": "FIGLI A CARICO · 2026"
   },
   {
    "hook": "شنو كيدخل؟",
@@ -84,8 +84,7 @@
      ]
     ],
     "cols": 2,
-    "focus": 1,
-    "focus_at": 3.0
+    "gap": 0.5
    },
    "big": "",
    "sub": ""
@@ -109,7 +108,7 @@
      "icon": "x",
      "color": "red"
     },
-    "gap": 1.5
+    "gap": 0.6
    },
    "big": "",
    "sub": "SOGLIA 1.000 €"
@@ -130,26 +129,25 @@
    "hook": "ماشي واجب",
    "text": "وهادشي ماشي واجب: المعلم هو اللي كيقرر. حافظ الفاتورات.",
    "v": {
-    "type": "hub",
-    "center": [
-     "briefcase",
-     "المعلم"
-    ],
+    "type": "icons",
     "items": [
      [
-      "users",
-      "هو اللي كيقرر"
+      "briefcase",
+      "المعلم كيقرر",
+      "gold"
      ],
      [
       "x",
-      "ماشي واجب"
+      "ماشي واجب",
+      "red"
      ],
      [
       "receipt",
-      "الفاتورات"
+      "الفاتورات",
+      "green"
      ]
     ],
-    "gap": 0.7
+    "gap": 0.6
    },
    "big": "",
    "sub": "DECIDE IL DATORE DI LAVORO"
