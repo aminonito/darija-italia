@@ -1,0 +1,60 @@
+{
+ "title": "خدام نهار العيد؟ عندك الحق ترتاح والخلصة كاملة",
+ "brand": "مغاربة إيطاليا",
+ "voice": "Zephyr",
+ "src_default": "L. 260/1949 · Money.it · EC News · BusinessOnline · QuiFinanza",
+ "scenes": [
+  {
+   "hook": "خدام نهار العيد؟",
+   "text": "غدا عيد الميلاد، والمعلم قال ليك تجي تخدم؟ قبل ما تجاوب، عرف الحق ديالك.",
+   "v": {"type": "people", "people": ["worker", "hijab"],
+         "say": [{"who": 0, "text": "المعلم قال نجي نخدم", "at": 0.3},
+                 {"who": 1, "text": "واش ضروري؟", "at": 2.6, "bg": "red"}]},
+   "big": "", "sub": "FESTIVITÀ · L. 260/1949"
+  },
+  {
+   "hook": "4 أيام ديال العيد",
+   "text": "خمسة وعشرين دجنبر، ستة وعشرين دجنبر، واحد يناير وستة يناير: أعياد رسمية فإيطاليا.",
+   "v": {"type": "cards", "cols": 2,
+         "cards": [["calendar", "25/12", "NATALE"], ["calendar", "26/12", "SANTO STEFANO"],
+                   ["calendar", "1/1", "CAPODANNO"], ["calendar", "6/1", "EPIFANIA"]],
+         "gap": 0.9},
+   "big": "", "sub": ""
+  },
+  {
+   "hook": "الخلصة كتبقى",
+   "text": "فهاد الأيام، القانون كيعطيك الحق ما تخدمش، والخلصة ديالك كتبقى عادية.",
+   "v": {"type": "vs",
+         "left": {"title": "ما خدمتيش", "value": "100%", "sub": "PAGA NORMALE", "icon": "check", "color": "green"},
+         "right": {"title": "خدمتي", "value": "EXTRA", "sub": "MAGGIORAZIONE", "icon": "coin-euro", "color": "gold"},
+         "gap": 0.8},
+   "big": "", "sub": ""
+  },
+  {
+   "hook": "خاص الاتفاق ديالك",
+   "text": "والمعلم ما يقدرش يفرض عليك الخدمة فالعيد بوحدو: خاصو اتفاق معاك.",
+   "v": {"type": "hub", "center": ["scale", "الاتفاق"],
+         "items": [["user", "نتا"], ["briefcase", "المعلم"], ["file-text", "الكونطرا"]], "gap": 0.6},
+   "big": "", "sub": "ACCORDO CON IL LAVORATORE"
+  },
+  {
+   "hook": "شوف الكونطرا",
+   "text": "ولكن رد البال: إلى سنيتي على بند فالكونطرا كيقول كتخدم فالأعياد، خاصك تمشي، والغياب يقدر يجيب ليك عقوبة.",
+   "v": {"type": "icons",
+         "items": [["file-text", "البند فالكونطرا", "gold"], ["check", "سنيتي عليه", "green"], ["alert-triangle", "عقوبة", "red"]],
+         "gap": 0.9},
+   "big": "", "sub": "CLAUSOLA FIRMATA"
+  },
+  {
+   "hook": "إلى خدمتي",
+   "text": "وإلى خدمتي نهار العيد، كتاخد زيادة على الخلصة، والنسبة كتلقاها فالكونطرا الجماعية ديالك.",
+   "big": "CCNL", "sub": "MAGGIORAZIONE FESTIVO"
+  },
+  {
+   "hook": "",
+   "big": "تابعنا", "sub": "يوتيوب: الفيديو الكامل",
+   "text": "واش غادي تخدم نهار العيد؟ كتب إيه ولا لا فالكومونتير. صيفطو لشي واحد خاصو يعرف. والفيديو الكامل بالتفصيل فاليوتيوب ديال مغاربة إيطاليا، تابعنا تما.",
+   "v": {"type": "map", "view": "med", "route": ["Casablanca", "Milano", "plane"], "pins": [], "dur": 2.2}
+  }
+ ]
+}
