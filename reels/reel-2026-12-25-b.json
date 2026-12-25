@@ -1,0 +1,181 @@
+{
+ "title": "الفرقيعات ديال راس العام فإيطاليا: شكون يقدر يشريهم؟",
+ "brand": "مغاربة إيطاليا",
+ "voice": "Iapetus",
+ "src_default": "D.Lgs. 123/2015 · Altroconsumo · Il Giornale · LentePubblica · QN",
+ "scenes": [
+  {
+   "hook": "فرقيعات راس العام؟",
+   "text": "غادي تشري الفرقيعات ديال راس العام؟ عرف القواعد ديال إيطاليا قبل.",
+   "v": {
+    "type": "people",
+    "people": [
+     "man",
+     "girl"
+    ],
+    "say": [
+     {
+      "who": 0,
+      "text": "شريت الفرقيعات للدراري",
+      "at": 0.3
+     },
+     {
+      "who": 1,
+      "text": "واش مسموحين؟",
+      "at": 2.4,
+      "bg": "red"
+     }
+    ]
+   },
+   "big": "",
+   "sub": "FUOCHI D'ARTIFICIO · D.Lgs. 123/2015"
+  },
+  {
+   "hook": "4 ديال الأصناف",
+   "text": "كاينين أربعة ديال الأصناف. الصنف الأول كيتباع من ربعطاش العام. الصنف الثاني من تمنطاش العام، وكيطلبو ليك الوثيقة.",
+   "v": {
+    "type": "cards",
+    "cols": 2,
+    "cards": [
+     [
+      "sticker",
+      "F1",
+      "14 ANNI"
+     ],
+     [
+      "id",
+      "F2",
+      "18 ANNI"
+     ],
+     [
+      "license",
+      "F3",
+      "18 + NULLA OSTA"
+     ],
+     [
+      "shield-check",
+      "F4",
+      "PROFESSIONISTI"
+     ]
+    ],
+    "focus": 1,
+    "focus_at": 5.6,
+    "gap": 0.9
+   },
+   "big": "",
+   "sub": ""
+  },
+  {
+   "hook": "الصنف 3 و4",
+   "text": "الصنف الثالث خاصو تمنطاش العام ورخصة من الكيستورا ولا رخصة السلاح. والصنف الرابع غير للمحترفين.",
+   "v": {
+    "type": "vs",
+    "left": {
+     "title": "الصنف الثالث",
+     "value": "F3",
+     "sub": "NULLA OSTA QUESTORE",
+     "icon": "license",
+     "color": "gold"
+    },
+    "right": {
+     "title": "الصنف الرابع",
+     "value": "F4",
+     "sub": "SOLO PROFESSIONISTI",
+     "icon": "x",
+     "color": "red"
+    },
+    "gap": 0.8
+   },
+   "big": "",
+   "sub": ""
+  },
+  {
+   "hook": "قرا التيكيتة",
+   "text": "قبل ما تخلص، قرا التيكيتة: الماركة سي إي، الصنف، والتعليمات بالطاليانية.",
+   "v": {
+    "type": "doc",
+    "title": "ETICHETTA",
+    "rows": [
+     "MARCHIO CE",
+     "CATEGORIA F2",
+     "ISTRUZIONI IN ITALIANO"
+    ],
+    "focus": 0,
+    "tag": "03 · CE",
+    "done": [],
+    "warn": [],
+    "at": 0.3
+   },
+   "big": "",
+   "sub": "MARCHIO CE"
+  },
+  {
+   "hook": "بلا تيكيتة؟ لا",
+   "text": "إلى ما كاينش هادشي، ولا الفرقيعة مصنوعة فالدار، ما تشريهاش: ممنوعة.",
+   "v": {
+    "type": "doc",
+    "title": "ETICHETTA",
+    "rows": [
+     "MARCHIO CE",
+     "CATEGORIA F2",
+     "ISTRUZIONI IN ITALIANO"
+    ],
+    "focus": 2,
+    "tag": "01 · ITALIANO",
+    "done": [
+     0,
+     1
+    ],
+    "warn": [],
+    "at": 0.2
+   },
+   "big": "",
+   "sub": "SENZA CE = VIETATO"
+  },
+  {
+   "hook": "شوف الكوموني",
+   "text": "والكوموني ديالك يقدر يمنعهم بقرار مؤقت فليالي العيد، واللي ما احترمش القرار كتجيه خطية.",
+   "v": {
+    "type": "hub",
+    "center": [
+     "home",
+     "الكوموني"
+    ],
+    "items": [
+     [
+      "file-text",
+      "القرار"
+     ],
+     [
+      "calendar",
+      "ليلة العيد"
+     ],
+     [
+      "alert-triangle",
+      "خطية"
+     ]
+    ],
+    "gap": 0.7
+   },
+   "big": "",
+   "sub": "ORDINANZA DEL SINDACO"
+  },
+  {
+   "hook": "",
+   "big": "تابعنا",
+   "sub": "يوتيوب: الفيديو الكامل",
+   "text": "غادي تشري الفرقيعات هاد العام؟ كتب إيه ولا لا فالكومونتير. صيفطو لشي واحد خاصو يعرف. والفيديو الكامل فاليوتيوب ديال مغاربة إيطاليا، تابعنا تما.",
+   "v": {
+    "type": "map",
+    "view": "med",
+    "route": [
+     "Casablanca",
+     "Milano",
+     "plane"
+    ],
+    "pins": [],
+    "dur": 2.2
+   }
+  }
+ ]
+}
