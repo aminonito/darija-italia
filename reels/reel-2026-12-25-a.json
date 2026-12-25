@@ -46,26 +46,26 @@
    "hook": "الشروط",
    "text": "الشروط: مسجل فاللائحة ديال الفلاحة، عامين ديال التأمين، ومية وجوج نهار ديال الكونتريبوطي فجوج سنين.",
    "v": {
-    "type": "hub",
-    "center": [
-     "tractor",
-     "الشروط"
-    ],
-    "items": [
+    "type": "cards",
+    "cols": 3,
+    "cards": [
      [
       "clipboard-check",
-      "اللائحة"
+      "اللائحة",
+      "ELENCHI"
      ],
      [
       "calendar",
-      "عامين"
+      "عامين",
+      "2 ANNI"
      ],
      [
       "file-text",
-      "الكونتريبوطي"
+      "الكونتريبوطي",
+      "102"
      ]
     ],
-    "gap": 1.6
+    "gap": 1.4
    },
    "big": "",
    "sub": "ELENCHI · 2 ANNI · 102 CONTRIBUTI"
@@ -76,20 +76,20 @@
    "v": {
     "type": "vs",
     "left": {
-     "title": "بالمدة",
-     "value": "40%",
-     "sub": "OTD",
-     "icon": "calendar",
-     "color": "green"
-    },
-    "right": {
      "title": "بلا مدة",
      "value": "30%",
      "sub": "OTI",
      "icon": "briefcase",
      "color": "gold"
     },
-    "gap": 1.6
+    "right": {
+     "title": "بالمدة",
+     "value": "40%",
+     "sub": "OTD",
+     "icon": "calendar",
+     "color": "green"
+    },
+    "gap": 1.4
    },
    "big": "",
    "sub": ""
@@ -119,7 +119,7 @@
       "IBAN"
      ]
     ],
-    "gap": 1.5
+    "gap": 0.9
    },
    "big": "",
    "sub": ""
