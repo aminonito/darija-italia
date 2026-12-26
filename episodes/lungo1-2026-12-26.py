@@ -64,7 +64,6 @@ BLOCKS = [
    P("عندك ولد غادي يدخل للمدرسة", ["woman", "child"], [(0, "شتنبر الجاي؟"), (1, "التسجيل فيناير", "green")]),
    dict(k="map", view="italy", pins=["Roma"], at="وزارة التعليم خرجات نوطة", box=BIGMAP),
    dict(k="doc", at="الطلبات كيتحلو من تمنية", box=DOCB, title="ISCRIZIONI A.S. 2027/2028", rows=SC, focus=1, tag="01"),
-   dict(k="steps", at="باقي سبعطاش يوم", box=WIDE, steps=[["اليوم", "26/12"], ["الحلان", "12/1"], ["الأجل", "16/2"]], gap=1.4, check_after=99),
    dict(k="doc", at="والطلب كيتدار أونلاين", box=DOCB, title="ISCRIZIONI A.S. 2027/2028", rows=SC, focus=2, tag="02", done=[1]),
    dict(k="icons", at="وباش تدخل ليها، خاصك", box=ICO, cols=4, items=[["key", "السبيد", "blue"], ["id", "الكارطا الإلكترونية", "green"], ["credit-card", "CNS", "gold"], ["world", "eIDAS", "red"]], gap=0.9),
    dict(k="cards", at="شكون اللي كيتسجل أونلاين؟", box=WIDE, cols=3, cards=[["school", "الابتدائي", "1ª"], ["school", "الإعدادي", "1ª"], ["school", "الثانوي", "1ª"]], gap=1.2),
@@ -100,7 +99,7 @@ BLOCKS = [
    dict(k="vs", at="الحق الرابع: إلى شريتي أونلاين", box=WIDE,
         right=dict(title="الحانوت", value="—", sub="regole del negozio", icon="building-store", color="gold"),
         left=dict(title="أونلاين", value="14", sub="giorni · recesso", icon="truck", color="green"), gap=1.6),
-   dict(k="map", view="north", hl=["Lombardia"], pins=["Milano"], at="وكل هاد الحقوق كتبقى", box=BIGMAP),
+   dict(k="map", view="north", hl=["Lombardia"], pins=["Milano"], at="وزيد: فبعض الجهات", box=BIGMAP),
    dict(k="steps", at="دير لائحة ديال الحوايج", box=WIDE, steps=[["اللائحة", "lista"], ["قارن", "2 negozi"], ["التيكي", "foto"]], gap=1.4, check_after=99),
  ])),
  dict(audio="C.wav", text=T["C"], chapter="03 · الميزانية 2027: التصويت الأخير", src=S_MAN, items=seq([
@@ -187,7 +186,7 @@ BLOCKS = [
    P("ولينا كتكمل تلت سنين", ["hijab", "child"], [(0, "لينا للماترنيل؟"), (1, "إيه، بالورقة", "green")]),
    dict(k="chapter", num="06", title="نختارو المدارس", at="الخطوة التانية: نختارو"),
    dict(k="bars", at="كاين بزاف ديال الأنظمة", box=BAR, bars=[["24", 24, "24h"], ["27", 27, "27h"], ["30", 30, "30h"], ["الوقت الكامل", 40, "40h"]]),
-   dict(k="bars", at="وفالماترنيل، خمسة وعشرين", box=BAR, bars=[["الصباح", 25, "25h"], ["عادي", 40, "40h"], ["حتى", 50, "50h"]]),
+   dict(k="bars", at="وفالماترنيل، خمسة وعشرين", box=BAR, bars=[["الصباح", 25, "25h"], ["عادي", 40, "40h"], ["ممتد", 50, "50h"]]),
    dict(k="chapter", num="06", title="الطلب", at="الخطوة التالتة: الطلب"),
    dict(k="steps", at="المدرسة اللي بغا هي اللولة", box=WIDE, steps=[["المدرسة 1", "scelta"], ["المدرسة 2", "subordine"], ["المدرسة 3", "subordine"]], gap=1.3, check_after=99),
    P("ولينا، نادية كتعمر الورقة", ["woman", "clerk"], [(0, "الورقة ديال لينا"), (1, "عطيها للمدرسة", "green")]),
@@ -238,7 +237,7 @@ BLOCKS = [
    P("السؤال التاسع، من إيمان", ["girl", "elder"], [(0, "1.100 درهم"), (1, "تولي 1.700", "green")]),
    dict(k="calendar", at="السؤال العاشر، من محمد", box=WIDE, day=29, month=12, sub="Senato · voto finale atteso"),
    P("السؤال الحاداش، من نادية", ["woman", "child"], [(0, "باقي الوقت؟"), (1, "حتى 31 دجنبر", "green")]),
-   P("وسؤال آخر، من عزيز", ["man", "clerk"], [(0, "التلفزة ناقص 50%؟"), (1, "شوف الثمن الأصلي", "gold")]),
+   P("وسؤال آخر، من عزيز", ["man", "clerk"], [(0, "التلفزة ناقص النص؟"), (1, "شوف الثمن الأصلي", "gold")]),
    P("السؤال التناش، من سلمى", ["woman", "student"], [(0, "باغي ليسي"), (1, "النصيحة ماشي ملزمة", "green")]),
    dict(k="map", view="south", pins=["Napoli"], at="والسؤال الأخير، من كمال", box=BIGMAP),
    dict(k="cta", at="وإلى عندك سؤال آخر", text="كتب سؤالك", sub="فالكومونتير"),
@@ -267,7 +266,7 @@ BLOCKS = [
 ]
 
 THUMB = dict(
-  title=[("التسجيل فالمدرسة", (236, 196, 96)), "من 12 يناير", "والصولد والبانسيون"],
-  num="12/1", numsub="حتى 16 فبراير · أونلاين",
+  title=[("التسجيل فالمدرسة", (236, 196, 96)), "كيبدا أونلاين", "والصولد والبانسيون"],
+  num="12/1", numsub="حتى 16 فبراير · 2027/2028",
   bottom="مغاربة إيطاليا · خبار مفيدة بالدارجة",
 )
