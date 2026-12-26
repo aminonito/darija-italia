@@ -2,7 +2,7 @@
  "title": "ولدك غادي يقرا فشتنبر؟ التسجيل من 12 يناير حتى 16 فبراير",
  "brand": "مغاربة إيطاليا",
  "voice": "Sulafat",
- "src_default": "MIM nota 222952 del 22/12/2026 · Orizzonte Scuola · Tecnica della Scuola · Studenti.it",
+ "src_default": "MIM nota 22/12/2026 · Orizzonte Scuola · Tecnica della Scuola",
  "scenes": [
   {
    "hook": "من 12 يناير",
@@ -76,18 +76,18 @@
    "v": {
     "type": "vs",
     "left": {
-     "title": "خاصو يتسجل",
-     "value": "31/12",
-     "sub": "6 ANNI · 2027",
-     "icon": "school",
-     "color": "green"
-    },
-    "right": {
      "title": "يقدر يتسجل",
      "value": "30/4",
      "sub": "ANTICIPO · 2028",
      "icon": "calendar",
      "color": "gold"
+    },
+    "right": {
+     "title": "خاصو يتسجل",
+     "value": "31/12",
+     "sub": "6 ANNI · 2027",
+     "icon": "school",
+     "color": "green"
     },
     "gap": 3.5
    },
