@@ -26,7 +26,7 @@ BIGMAP = (160, 200, 1760, 880)
 HUBB = (260, 200, 1660, 860)
 DOCB = (560, 190, 1360, 880)
 CIT = ["RESIDENZA LEGALE IN ITALIA", "PERMESSO DI SOGGIORNO VALIDO", "REDDITO MIN 8.263,31 €/ANNO", "GIURAMENTO ENTRO 6 MESI"]
-ASS = ["DOMANDA ONLINE · ASSEGNO SOCIALE", "CONTROLLO CONTRIBUTI (UNEX)", "TABELLA REDDITI INPS", "INVIO DOMANDA"]
+ASS = ["DOMANDA ONLINE", "CONTROLLO CONTRIBUTI (UNEX)", "TABELLA REDDITI INPS", "INVIO DOMANDA"]
 
 
 def P(at, people, says, until=None):
@@ -72,7 +72,7 @@ BLOCKS = [
    dict(k="vs", at="تالتا، الماماوات الخدامات", box=WIDE,
         right=dict(title="2026", value="60 €", sub="فالشهر", icon="heart", color="blue"),
         left=dict(title="2027", value="100 €", sub="مشروع", icon="heart", color="gold"), gap=1.4),
-   dict(k="big", at="رابعا، المتقاعدين", text="300 €", sub="75 عام · pensione ≤ 28.000 €"),
+   dict(k="big", at="رابعا، المتقاعدين", text="300 €", sub="over 75 · pensione max 28.000 €"),
    dict(k="hub", at="وخامسا، كوطا أربعة وستين", box=HUBB, center=["briefcase", "كوطا 64"],
         items=[["user", "64 عام", "blue"], ["calendar", "39 · 38 عام", "green"], ["calculator", "contributivo", "gold"], ["clock", "ماي 2027", "red"]], gap=1.0),
  ])),
@@ -86,9 +86,7 @@ BLOCKS = [
    dict(k="big", at="يعني باقي ليك تلاتة", text="3", sub="أيام"),
    dict(k="map", view="north", pins=["Bergamo"], at="مثال من عندنا: فاطمة فبيرغامو", box=BIGMAP),
    P("إلى ما كملاتش الطلب", ["hijab", "clerk"], [(0, "الشهادة ديال بابا؟"), (1, "كمل قبل 31/12", "gold")]),
-   dict(k="hub", at="شكون غادي يدير التقييم؟", box=HUBB, center=["users", "اللجنة"],
-        items=[["stethoscope", "طبيب الإينبس", "blue"], ["stethoscope", "الرئيس", "green"], ["heart", "الجمعيات", "gold"], ["user", "نفسي · اجتماعي", "red"]], gap=0.9),
-   dict(k="chapter", num="03", title="الأسينيو سوسيالي", at="الخبر التالت: الأسينيو"),
+   dict(k="head", text="الأسينيو سوسيالي", sub="assegno sociale", at="الخبر التالت: الأسينيو"),
    dict(k="bars", at="فعام ألفين وستة وعشرين، المبلغ", box=BAR, bars=[["2026", 546.24, "546,24 €"], ["2027", 563.72, "563,72 €"]]),
    dict(k="big", at="والسن من يناير", text="67 + 1", sub="عام · شهر"),
    dict(k="doc", at="الجديد: الإينبس نشرات", box=DOCB, title="INPS · ASSEGNO SOCIALE", rows=ASS, focus=0, tag="01"),
@@ -98,8 +96,8 @@ BLOCKS = [
    dict(k="map", view="south", pins=["Napoli"], at="مثال: الحاجة زهرة", box=BIGMAP),
    P("ملي تعمر الطلب", ["elder", "office"], [(0, "شنو هاد الجدول؟"), (1, "سولي قبل", "green")]),
  ])),
- dict(audio="C.wav", text=T["C"], chapter="04 · الفلوس ديال يناير", src=S_GEN, items=seq([
-   dict(k="chapter", num="04", title="الفلوس ديال يناير", at=0.3),
+ dict(audio="C.wav", text=T["C"], chapter="03 · الفلوس ديال يناير", src=S_GEN, items=seq([
+   dict(k="chapter", num="03", title="الفلوس ديال يناير", at=0.3),
    dict(k="vs", at="البانسيون ديال يناير كتخلص", box=WIDE,
         right=dict(title="البوسطا", value="4/1", sub="الإثنين", icon="mailbox", color="gold"),
         left=dict(title="البنك", value="5/1", sub="التلاتا", icon="building-bank", color="blue"), gap=1.4),
@@ -116,8 +114,8 @@ BLOCKS = [
    dict(k="map", view="north", pins=["Milano"], at="ومثال آخر: سعيد فميلانو", box=BIGMAP),
    P("قبل واحد وتلاتين يناير، خاصو", ["worker", "office"], [(0, "خدمت شي ساعات"), (1, "صرح بالمدخول", "green")]),
  ])),
- dict(audio="D.wav", text=T["D"], chapter="05 · الآجال ديال آخر العام", src=S_SCA, items=seq([
-   dict(k="chapter", num="05", title="آجال آخر العام", at=0.3),
+ dict(audio="D.wav", text=T["D"], chapter="04 · الآجال ديال آخر العام", src=S_SCA, items=seq([
+   dict(k="chapter", num="04", title="آجال آخر العام", at=0.3),
    dict(k="big", at="باقي غير تلاتة", text="31/12", sub="3 أيام"),
    dict(k="bars", at="الأول: بونوس الماماوات", box=BAR, bars=[["فالشهر", 60, "60 €"], ["فالعام", 720, "720 €"]]),
    dict(k="icons", at="للماما الخدامة اللي عندها", box=ICO, cols=4, items=[["users", "جوج ولاد", "blue"], ["school", "الصغير تحت 10", "green"], ["coin-euro", "40.000 €", "gold"], ["x", "الكولف لا", "red"]], gap=0.9),
@@ -136,8 +134,8 @@ BLOCKS = [
         items=[["heart", "الماماوات", "blue"], ["school", "الكريش", "green"], ["receipt-tax", "الإيفا", "gold"], ["id", "الكارطا", "red"]], gap=1.0),
    dict(k="cta", at="إلى عجبك هاد الشرح", text="ابوني فالقناة", sub="وشارك الفيديو"),
  ])),
- dict(audio="E.wav", text=T["E"], chapter="06 · الإيزي 2027 من 1 يناير", src=S_ISE, items=seq([
-   dict(k="chapter", num="06", title="الإيزي 2027", at=0.3),
+ dict(audio="E.wav", text=T["E"], chapter="05 · الإيزي 2027 من 1 يناير", src=S_ISE, items=seq([
+   dict(k="chapter", num="05", title="الإيزي 2027", at=0.3),
    dict(k="cards", at="علاش مهم؟ حيت بزاف", box=WIDE, cols=3, cards=[["users", "الأسينيو أونيكو", "AUU"], ["wallet", "الأدي", "ADI"], ["bolt", "الضو والغاز", "bonus"], ["school", "الكريش", "nido"], ["home", "الكوموني", "servizi"], ["heart", "الماماوات", "bonus"]], gap=1.0),
    dict(k="vs", at="شنو كيدخل فالإيزي", box=WIDE,
         right=dict(title="المداخيل", value="2025", sub="redditi", icon="report-money", color="blue"),
@@ -151,11 +149,11 @@ BLOCKS = [
    dict(k="steps", at="والتواريخ: للأدي", box=WIDE, steps=[["الأدي", "31/1"], ["الأسينيو أونيكو", "28/2"], ["الفرق", "30/6"]], gap=1.4, check_after=99),
    dict(k="map", view="north", pins=["Bologna"], at="مثال من عندنا: يوسف فبولونيا", box=BIGMAP),
    P("يمشي للكاف فالأسبوع", ["man", "clerk"], [(0, "عندي دار فالناظور"), (1, "صرح بيها", "gold")]),
-   dict(k="steps", at="والأخطاء اللي كنشوفوها", box=WIDE, steps=[["تسنى مارس", "no"], ["الصولد ديال اليوم", "no"], ["نسا المغرب", "no"], ["ما شافش", "no"]], gap=1.4, bad=True, check_after=99),
+   dict(k="steps", at="والأخطاء اللي كنشوفوها", box=WIDE, steps=[["تسنى مارس", "لا"], ["الصولد ديال اليوم", "لا"], ["نسا المغرب", "لا"], ["ما شافش", "لا"]], gap=1.4, bad=True, check_after=99),
    P("وحاجة أخرى: إلى تبدلات", ["woman", "child"], [(0, "تزاد ليا ولد"), (1, "عاود الإيزي", "green")]),
  ])),
- dict(audio="F.wav", text=T["F"], chapter="07 · كتسنى الجنسية؟ 3 شروط حتى للجورامينطو", src=S_CIT, items=seq([
-   dict(k="chapter", num="07", title="كتسنى الجنسية؟", at=0.3),
+ dict(audio="F.wav", text=T["F"], chapter="06 · كتسنى الجنسية؟ 3 شروط حتى للجورامينطو", src=S_CIT, items=seq([
+   dict(k="chapter", num="06", title="كتسنى الجنسية؟", at=0.3),
    P("بزاف ديال الناس كيحسابو", ["man", "office"], [(0, "صيفطت الطلب، صافي؟"), (1, "لا، حتى الجورامينطو", "gold")]),
    dict(k="bars", at="والمدة ديال الجواب", box=BAR, bars=[["عادة", 24, "24 شهر"], ["الماكسيموم", 36, "36 شهر"]]),
    dict(k="doc", at="الشرط الأول: الإقامة", box=DOCB, title="CITTADINANZA · REQUISITI", rows=CIT, focus=0, tag="01"),
@@ -177,8 +175,8 @@ BLOCKS = [
    dict(k="big", at="وتعاود تخلص ميتين", text="266 €", sub="250 + 16"),
    dict(k="icons", at="وتلاتة ديال النصائح", box=ICO, cols=3, items=[["mail", "الإيميل والبيك", "blue"], ["file-text", "أوراق المدخول", "green"], ["plane", "السفر الطويل", "red"]], gap=1.0),
  ])),
- dict(audio="G.wav", text=T["G"], chapter="08 · من المغرب: قانون المالية 2027", src=S_MAR, items=seq([
-   dict(k="chapter", num="08", title="من المغرب", at=0.3),
+ dict(audio="G.wav", text=T["G"], chapter="07 · من المغرب: قانون المالية 2027", src=S_MAR, items=seq([
+   dict(k="chapter", num="07", title="من المغرب", at=0.3),
    dict(k="map", **MED, pins=["Rabat"], at="الخبر الأول: قانون المالية", box=BIGMAP),
    dict(k="bars", at="مجلس المستشارين صوت", box=BAR, bars=[["نعم", 47, "47"], ["لا", 15, "15"]]),
    dict(k="bars", at="ومن بعد، مجلس النواب", box=BAR, bars=[["نعم", 191, "191"], ["لا", 128, "128"]]),
@@ -191,12 +189,12 @@ BLOCKS = [
         items=[["phone", "أونلاين", "blue"], ["id", "الهوية الرقمية", "green"], ["license", "نسخة", "gold"], ["calendar", "عام فإيطاليا", "red"]], gap=1.0),
    dict(k="map", **MED, route=["Milano", "Casablanca", "plane"], at="وكاين اللي غادي يسافر", box=BIGMAP),
    dict(k="vs", at="جوج نصائح: إلى البيرميسو", box=WIDE,
-        right=dict(title="مباشرة", value="دغري", sub="Italia → Marocco", icon="plane", color="green"),
+        right=dict(title="مباشرة", value="دغري", sub="Italia - Marocco", icon="plane", color="green"),
         left=dict(title="الطوموبيل", value="180", sub="يوم فالعام", icon="car", color="blue"), gap=1.4),
-   dict(k="bars", at="وخبر آخر على الفلوس", box=BAR, bars=[["2025", 92.6, "92,6 MMDH"], ["2026", 103, "103 MMDH"]]),
+   dict(k="bars", at="وخبر آخر على الفلوس", box=BAR, bars=[["9/2025", 92.6, "92,6 MMDH"], ["9/2026", 103, "103 MMDH"]]),
  ])),
- dict(audio="H.wav", text=T["H"], chapter="09 · سؤال وجواب", src=S_QA, items=seq([
-   dict(k="chapter", num="09", title="سؤال وجواب", at=0.3),
+ dict(audio="H.wav", text=T["H"], chapter="08 · سؤال وجواب", src=S_QA, items=seq([
+   dict(k="chapter", num="08", title="سؤال وجواب", at=0.3),
    P("السؤال الأول: طلبت الجنسية", ["man", "office"], [(0, "البيرميسو غادي يسالي"), (1, "جددو 90 يوم قبل", "gold")]),
    P("السؤال التاني: عندي الأسينيو", ["elder", "clerk"], [(0, "المراقبة كتهمني؟"), (1, "الطلبات الجديدة", "green")]),
    P("السؤال التالت: الطبيب دار", ["hijab", "office"], [(0, "شهادة الواليدة؟"), (1, "قبل 31/12", "red")]),
@@ -210,7 +208,7 @@ BLOCKS = [
    dict(k="map", view="north", pins=["Bergamo", "Milano"], at="السؤال الحداش", box=BIGMAP),
    dict(k="bars", at="السؤال التناش", box=BAR, bars=[["دابا", 700, "700 €"], ["يناير", 722.4, "722,40 €"]]),
  ])),
- dict(audio="I.wav", text=T["I"], chapter="10 · الملخص والتواريخ", src=S_QA, items=seq([
+ dict(audio="I.wav", text=T["I"], chapter="09 · الملخص والتواريخ", src=S_QA, items=seq([
    dict(k="head", text="الملخص فدقيقة", at=0.2),
    dict(k="rows", at="واحد: الميزانية", rows=[
      ("الميزانية", "29/12", "واحد: الميزانية"),
