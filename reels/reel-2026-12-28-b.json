@@ -2,7 +2,7 @@
  "title": "الكوسيون ديال الكرا: الفائدة طالعة لـ3,4% من يناير",
  "brand": "مغاربة إيطاليا",
  "voice": "Charon",
- "src_default": "DM MEF 14/12/2026 · Edotto · InformazioneFiscale · Condominioweb",
+ "src_default": "DM MEF 14/12/2026 · Edotto · InformazioneFiscale",
  "scenes": [
   {
    "hook": "عندك كوسيون ديال الكرا؟",
@@ -115,7 +115,7 @@
     "type": "calendar",
     "day": 31,
     "month": 12,
-    "sub": "RAVVEDIMENTO · 1,6% → 3,4%"
+    "sub": "RAVVEDIMENTO 2027 · 3,4%"
    },
    "big": "",
    "sub": ""
@@ -128,18 +128,18 @@
     "steps": [
      [
       "الكونطرا",
-      "1"
+      "CONTRATTO"
      ],
      [
       "الحساب",
-      "3,4%"
+      "× 3,4%"
      ],
      [
-      "طلب الفوائد",
-      "2027"
+      "الطلب",
+      "INTERESSI"
      ]
     ],
-    "gap": 1.0,
+    "gap": 0.6,
     "check_after": 99
    },
    "big": "",
