@@ -2,39 +2,153 @@
  "title": "الكونطرا سالات؟ البيرميسو ما كيتحيدش: عام على الأقل",
  "brand": "مغاربة إيطاليا",
  "voice": "Orus",
- "src_default": "D.Lgs. 286/1998 art. 22 c. 11 · Assolombarda · FiscoeTasse (circ. Min. Interno 40579/2016)",
+ "src_default": "TUI art. 22 c. 11 · Assolombarda · FiscoeTasse",
  "scenes": [
-  {"hook": "خسرتي الخدمة؟",
+  {
+   "hook": "خسرتي الخدمة؟",
    "text": "الكونطرا ديالك سالات فواحد وتلاتين دجنبر؟ ما تخافش: إلى خسرتي الخدمة، البيرميسو ما كيتحيدش.",
-   "v": {"type": "people", "people": ["worker", "clerk"],
-         "say": [{"who": 0, "text": "الكونطرا سالات", "at": 0.3},
-                 {"who": 1, "text": "البيرميسو باقي", "at": 3.4, "bg": "green"}]},
-   "big": "", "sub": "PERMESSO PER ATTESA OCCUPAZIONE"},
-  {"hook": "عام على الأقل",
+   "v": {
+    "type": "people",
+    "people": [
+     "worker",
+     "clerk"
+    ],
+    "say": [
+     {
+      "who": 0,
+      "text": "الكونطرا سالات",
+      "at": 0.3
+     },
+     {
+      "who": 1,
+      "text": "البيرميسو باقي",
+      "at": 3.4,
+      "bg": "green"
+     }
+    ]
+   },
+   "big": "",
+   "sub": "PERMESSO PER ATTESA OCCUPAZIONE"
+  },
+  {
+   "hook": "عام على الأقل",
    "text": "كتقدر تاخد البيرميسو ديال انتظار الخدمة، على الأقل عام، باش تقلب على خدمة جديدة.",
-   "big": "12", "sub": "شهر على الأقل"},
-  {"hook": "والنازبي؟",
+   "big": "12",
+   "sub": "شهر على الأقل"
+  },
+  {
+   "hook": "والنازبي؟",
    "text": "وإلى كنتي كتشد النازبي أكثر من عام، البيرميسو كيبقى حتى تسالي النازبي.",
-   "v": {"type": "vs",
-         "right": {"title": "بلا نازبي", "value": "12", "sub": "شهر", "icon": "calendar", "color": "green"},
-         "left": {"title": "النازبي طويلة", "value": "18", "sub": "شهر", "icon": "coin-euro", "color": "green"},
-         "gap": 1.6},
-   "big": "", "sub": "NASpI"},
-  {"hook": "شنو دير",
+   "v": {
+    "type": "vs",
+    "right": {
+     "title": "بلا نازبي",
+     "value": "12",
+     "sub": "شهر",
+     "icon": "calendar",
+     "color": "green"
+    },
+    "left": {
+     "title": "النازبي طويلة",
+     "value": "18",
+     "sub": "شهر",
+     "icon": "coin-euro",
+     "color": "green"
+    },
+    "gap": 1.6
+   },
+   "big": "",
+   "sub": "NASpI"
+  },
+  {
+   "hook": "شنو دير",
    "text": "سجل راسك فالسونطرو ديال الإمبييغو، وطلب النازبي قبل تمنية وستين يوم، وفالتجديد طلب البيرميسو ديال انتظار الخدمة.",
-   "v": {"type": "hub", "center": ["briefcase", "انتظار الخدمة"],
-         "items": [["building-bank", "السونطرو"], ["coin-euro", "النازبي"], ["id", "البيرميسو"]], "gap": 1.6},
-   "big": "", "sub": "CENTRO PER L'IMPIEGO"},
-  {"hook": "الموسمي لا",
+   "v": {
+    "type": "steps",
+    "steps": [
+     [
+      "السونطرو",
+      "CPI"
+     ],
+     [
+      "النازبي",
+      "68"
+     ],
+     [
+      "التجديد",
+      "ATTESA"
+     ]
+    ],
+    "gap": 1.4,
+    "check_after": 99
+   },
+   "big": "",
+   "sub": "CENTRO PER L'IMPIEGO"
+  },
+  {
+   "hook": "الموسمي لا",
    "text": "ولكن الخدمة الموسمية ما داخلاش فهاد القاعدة.",
-   "v": {"type": "icons", "items": [["tractor", "الخدمة الموسمية", "red"], ["x", "ماشي عام", "red"]], "gap": 0.8},
-   "big": "", "sub": "LAVORO STAGIONALE"},
-  {"hook": "من بعد",
+   "v": {
+    "type": "cards",
+    "cards": [
+     [
+      "briefcase",
+      "الخدمة العادية",
+      "SÌ · 12 MESI"
+     ],
+     [
+      "tractor",
+      "الخدمة الموسمية",
+      "NO"
+     ]
+    ],
+    "cols": 2,
+    "focus": 1,
+    "focus_at": 1.6
+   },
+   "big": "",
+   "sub": "LAVORO STAGIONALE"
+  },
+  {
+   "hook": "من بعد",
    "text": "ومن بعد العام، باش تجددو، خاصك دخل على الأقل قد الأسينيو سوسيال، ويتحسب حتى دخل العائلة الساكنة معاك.",
-   "v": {"type": "icons", "items": [["wallet", "الدخل ديالك"], ["users", "دخل العائلة"], ["file-text", "الأسينيو سوسيال"]], "gap": 1.2},
-   "big": "", "sub": "ASSEGNO SOCIALE"},
-  {"hook": "", "big": "تابعنا", "sub": "يوتيوب: الفيديو الكامل",
+   "v": {
+    "type": "icons",
+    "items": [
+     [
+      "wallet",
+      "الدخل ديالك"
+     ],
+     [
+      "users",
+      "دخل العائلة"
+     ],
+     [
+      "file-text",
+      "الأسينيو سوسيال"
+     ]
+    ],
+    "gap": 0.9
+   },
+   "big": "",
+   "sub": "ASSEGNO SOCIALE"
+  },
+  {
+   "hook": "",
+   "big": "تابعنا",
+   "sub": "يوتيوب: الفيديو الكامل",
    "text": "خسرتي الخدمة؟ كتب إيه ولا لا فالكومونتير. سيفي الفيديو، وصيفطو لشي واحد خاصو يعرف. والفيديو الكامل بالتفصيل فاليوتيوب ديال مغاربة إيطاليا، تابعنا تما.",
-   "v": {"type": "map", "view": "med", "route": ["Casablanca", "Milano", "plane"], "pins": [], "dur": 2.2}}
+   "v": {
+    "type": "map",
+    "view": "med",
+    "route": [
+     "Casablanca",
+     "Milano",
+     "plane"
+    ],
+    "pins": [],
+    "dur": 2.2
+   }
+  }
  ]
 }
