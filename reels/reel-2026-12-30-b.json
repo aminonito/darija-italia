@@ -1,0 +1,170 @@
+{
+ "title": "البونات ديال الماكلة: 10 أورو بلا ضريبة",
+ "brand": "مغاربة إيطاليا",
+ "voice": "Orus",
+ "src_default": "L. 199/2025 · PMI.it · Sky TG24 · InvestireOggi",
+ "scenes": [
+  {
+   "hook": "10 أورو بلا ضريبة",
+   "text": "عندك البونات ديال الماكلة؟ قرا معايا تلت حوايج.",
+   "v": {
+    "type": "people",
+    "people": [
+     "worker",
+     "hijab"
+    ],
+    "say": [
+     {
+      "who": 0,
+      "text": "عندي البونات",
+      "at": 0.3
+     },
+     {
+      "who": 1,
+      "text": "يلاه نقراوهم",
+      "at": 2.6,
+      "bg": "green"
+     }
+    ]
+   },
+   "big": "",
+   "sub": "BUONO PASTO · 3 VOCI"
+  },
+  {
+   "hook": "إلكتروني ولا كاغط؟",
+   "text": "الأولى: إلكتروني ولا كاغط. من ألفين وستة وعشرين، الإلكتروني بلا ضريبة حتى عشرة أورو فالنهار، والكاغط غير ربعة.",
+   "v": {
+    "type": "doc",
+    "title": "BUONO PASTO",
+    "rows": [
+     "ELETTRONICO / CARTACEO",
+     "VALORE NOMINALE",
+     "MAX 8 BUONI"
+    ],
+    "focus": 0,
+    "tag": "03 · ELETTRONICO",
+    "done": [],
+    "warn": [],
+    "at": 0.2
+   },
+   "big": "",
+   "sub": "ELETTRONICO 10 € · CARTACEO 4 €"
+  },
+  {
+   "hook": "القيمة ديال البون",
+   "text": "التانية: القيمة. اللي فات الحد كيدخل فالخلصة وكتخلص عليه الضريبة.",
+   "v": {
+    "type": "doc",
+    "title": "BUONO PASTO",
+    "rows": [
+     "ELETTRONICO / CARTACEO",
+     "VALORE NOMINALE",
+     "MAX 8 BUONI"
+    ],
+    "focus": 1,
+    "tag": "02 · VALORE NOMINALE",
+    "done": [
+     0
+    ],
+    "warn": [],
+    "at": 0.2
+   },
+   "big": "",
+   "sub": "IRPEF + CONTRIBUTI"
+  },
+  {
+   "hook": "تمنية فمرة وحدة",
+   "text": "التالتة: حتى تمنية ديال البونات فمرة وحدة، ولكن ما كيتبدلوش بالفلوس.",
+   "v": {
+    "type": "doc",
+    "title": "BUONO PASTO",
+    "rows": [
+     "ELETTRONICO / CARTACEO",
+     "VALORE NOMINALE",
+     "MAX 8 BUONI"
+    ],
+    "focus": 2,
+    "tag": "01 · MAX 8 BUONI",
+    "done": [
+     0,
+     1
+    ],
+    "warn": [
+     2
+    ],
+    "at": 0.2
+   },
+   "big": "",
+   "sub": "D.M. 122/2017"
+  },
+  {
+   "hook": "مثال فالعام",
+   "text": "مثال من عندنا: عشرة أورو إلكتروني، ميتين وعشرين نهار: ألفين وميتين أورو فالعام بلا ضريبة.",
+   "v": {
+    "type": "vs",
+    "right": {
+     "title": "إلكتروني",
+     "value": "2.200 €",
+     "sub": "ESENTI · 10 € × 220",
+     "icon": "credit-card",
+     "color": "green"
+    },
+    "left": {
+     "title": "كاغط",
+     "value": "1.320 €",
+     "sub": "TASSATI · 6 € × 220",
+     "icon": "receipt",
+     "color": "red"
+    },
+    "gap": 3.0
+   },
+   "big": "",
+   "sub": "ESEMPIO · 220 GIORNI"
+  },
+  {
+   "hook": "شكون كيقرر؟",
+   "text": "والقيمة كيقررها المعلم حسب الاتفاق، ما كتزادش بوحدها.",
+   "v": {
+    "type": "cards",
+    "cards": [
+     [
+      "briefcase",
+      "المعلم",
+      "DATORE DI LAVORO"
+     ],
+     [
+      "file-text",
+      "الاتفاق",
+      "ACCORDO"
+     ],
+     [
+      "users",
+      "السانديكا",
+      "SINDACATO"
+     ]
+    ],
+    "cols": 3,
+    "gap": 0.7
+   },
+   "big": "",
+   "sub": ""
+  },
+  {
+   "hook": "",
+   "big": "تابعنا",
+   "sub": "يوتيوب: الفيديو الكامل",
+   "text": "البونات ديالك إلكترونيين؟ كتب إيه ولا لا فالكومونتير. سيفي الفيديو وصيفطو لشي واحد خاصو يعرف. والفيديو الكامل فاليوتيوب ديال مغاربة إيطاليا، تابعنا تما.",
+   "v": {
+    "type": "map",
+    "view": "med",
+    "route": [
+     "Milano",
+     "Casablanca",
+     "plane"
+    ],
+    "pins": [],
+    "dur": 2.2
+   }
+  }
+ ]
+}
