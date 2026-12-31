@@ -1,0 +1,9 @@
+{
+ "model": "gemini-3.8-flash-tts",
+ "voice": "Zephyr",
+ "ok": [
+  "H",
+  "I"
+ ],
+ "errors": {}
+}
