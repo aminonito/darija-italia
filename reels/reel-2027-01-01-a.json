@@ -83,20 +83,20 @@
    "v": {
     "type": "vs",
     "right": {
-     "title": "قبل",
-     "value": "1",
-     "sub": "دجنبر",
-     "icon": "calendar",
-     "color": "gold"
-    },
-    "left": {
-     "title": "دابا",
+     "title": "2027",
      "value": "300 €",
      "sub": "كل 3 شهور",
      "icon": "coin-euro",
      "color": "green"
     },
-    "gap": 1.2
+    "left": {
+     "title": "2026",
+     "value": "دجنبر",
+     "sub": "مرة وحدة",
+     "icon": "calendar",
+     "color": "gold"
+    },
+    "gap": 1.4
    },
    "big": "",
    "sub": "PAGAMENTO TRIMESTRALE"
