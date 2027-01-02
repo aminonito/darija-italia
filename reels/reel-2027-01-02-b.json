@@ -46,26 +46,27 @@
    "hook": "الشروط",
    "text": "خاصك تكون خدام بالكونطرا ودوزتي فترة التجربة، والزواج يكون مدني، ماشي غير ديني.",
    "v": {
-    "type": "hub",
-    "center": [
-     "heart",
-     "الكونجي"
-    ],
-    "items": [
+    "type": "cards",
+    "cols": 3,
+    "cards": [
      [
       "briefcase",
-      "الكونطرا"
+      "الكونطرا",
+      "CONTRATTO"
      ],
      [
       "check",
-      "البروفا"
+      "البروفا",
+      "PROVA SUPERATA"
      ],
      [
       "file-certificate",
-      "زواج مدني"
+      "زواج مدني",
+      "EFFETTI CIVILI"
      ]
     ],
-    "gap": 0.9
+    "focus": 2,
+    "focus_at": 3.6
    },
    "big": "",
    "sub": ""
